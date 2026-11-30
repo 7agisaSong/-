@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-11-29
-生成時刻: 11:39:49
+生成日: 2026-11-30
+生成時刻: 11:58:37
 
 おはようございます。
-今日は2026年11月29日、日曜日です。
+今日は2026年11月30日、月曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙。
-アメリカの有力紙は、宇宙開発企業「スペースX」が提供する人工衛星を使ったインターネット接続サービスがイランによる攻撃に利用されていたとしたうえで、安全保障上の脅威となる事態への懸念を伝えています。
-NHK主要ニュースから、東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか。
-28日夜、東京 世田谷区の三軒茶屋駅の連絡通路で、50代の男性が頭などを殴られ、死亡しました。男性を殴ったとみられる男はそのまま立ち去ったということで、警視庁は傷害致死事件として逃げた男の行方を捜査し…
-NHK主要ニュースから、北～西日本の日本海側 大気非常に不安定 交通への影響など注意。
-上空の寒気の影響で、日本海側を中心に大気の状態が非常に不安定になり、北海道や北陸などで雪が降っています。交通への影響などに注意してください。
-MusicRadarから、Our number 1-rated audio interface is discounted for Black Friday - save up to $120 on Focusrite interfaces in the Sweetwater sale。
-Focusrite makes some of the best value-for-money interfaces on the market, and that's only gotten better with this Black Friday deal at Sweetwater
-NHK主要ニュースから、千葉 自動車専用道路で複数台絡む事故 20代の女性2人死亡。
-28日夜、千葉市の自動車専用道路で複数台の車が絡む事故があり、警察によりますと横転した車に乗っていた20代の女性2人が死亡しました。警察は事故の原因などを詳しく調べています。
-TechCrunchから、Iran reportedly used Starlink in military operations against U.S.。
-Sounds like SpaceX CEO Elon Musk was not happy when he found out.
-MusicRadarから、Save, spend, splurge! 5 of our highest-rated studio headphones are up to 20% off in these still-live Black Friday sales。
-Whether you’re upgrading on a budget or splurging on flagship open-backs, almost every model from our buying guide is discounted right now
-TechCrunchから、Anthropic denies that Claude is ‘trained to sabotage work’。
-Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
-NHK主要ニュースから、宮城 山中に2人の遺体 女子高校生と容疑者 SNSで知り合ったか。
-宮城県の山中で身元が分からない2人の遺体が見つかった事件で、行方が分からなくなっている横浜市の女子高校生を連れ去った疑いで逮捕された宮城県の33歳の容疑者は女子高校生とSNSを通じて知り合っていたこと…
-MusicRadarから、The greatest free plugin of all time just got a big update。
-Or to put it another way: Hey, did you know Valhalla Supermassive 6 is out?
-BBC Worldから、Argentina's bid to stop Falklands oil drilling rejected。
-A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.
-TechCrunchから、OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’。
-After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
+NHK主要ニュースから、宮城 山中2人遺体事件 容疑者から横浜の女子高校生SNSに接触か。
+宮城県の山中で身元が分からない2人の遺体が見つかった事件で、行方が分からなくなっている横浜市の女子高校生を連れ去った疑いで逮捕された容疑者のスマートフォンに女子高校生のSNSに自分からメッセージを送っ…
+NHK主要ニュースから、北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア。
+中国の国営メディアは北朝鮮のキム・ジョンウン（金正恩）総書記が国賓として中国を訪問すると伝えました。 アメリカのトランプ大統領がキム総書記との会談に意欲を示すなか、米中の首脳は今月に続いて来月も会談…
+BBC Worldから、Kim Jong Un to visit China, says state media。
+This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.
+NHK主要ニュースから、鈴木誠也がパドレスと契約合意 米メディア カブスからFA。
+大リーグ、カブスからフリーエージェントとなっていた鈴木誠也選手が、パドレスと契約に合意したとアメリカの複数のメディアが伝えました。 パドレスはドジャースと同じナショナルリーグ西部地区に所属するチーム…
+BBC Worldから、What you need to know about Rodrigo Duterte’s historic ICC trial。
+The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.
+NHK主要ニュースから、スペイン総選挙 野党が勝利宣言 8年ぶりの政権交代へ。
+11月29日に投票が行われたスペインの総選挙は、開票作業がほぼ終わり、中道右派の最大野党がサンチェス首相率いる中道左派の与党を抑えて第1党になる見通しです。ただ単独で過半数には届かず、地元メディアは、…
+TechCrunchから、India’s Astrobase raises $75M to build SpaceX-style reusable rockets。
+The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.
+BBC Worldから、North Korean barbecue boom points to cash influx from war and cyber-crime。
+A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.
+NHK主要ニュースから、マレーシアの国際空港で22歳の日本人女性が転落死。
+マレーシアの首都クアラルンプール近郊にある国際空港のターミナルで29日、22歳の日本人の女性が転落して死亡し、現地の警察が当時の状況を調べています。
+TechCrunchから、From smart contact lenses to smart bandages, tech is getting closer to the human body。
+Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.
+TechCrunchから、Whatever you do with AI, don’t use it to secretly record your dates。
+A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+TechCrunchから、Is the newsletter business slowing down?。
+Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
