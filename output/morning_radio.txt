@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-11-30
-生成時刻: 11:58:37
+生成日: 2026-12-01
+生成時刻: 19:12:54
 
 おはようございます。
-今日は2026年11月30日、月曜日です。
+今日は2026年12月1日、火曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、宮城 山中2人遺体事件 容疑者から横浜の女子高校生SNSに接触か。
-宮城県の山中で身元が分からない2人の遺体が見つかった事件で、行方が分からなくなっている横浜市の女子高校生を連れ去った疑いで逮捕された容疑者のスマートフォンに女子高校生のSNSに自分からメッセージを送っ…
-NHK主要ニュースから、北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア。
-中国の国営メディアは北朝鮮のキム・ジョンウン（金正恩）総書記が国賓として中国を訪問すると伝えました。 アメリカのトランプ大統領がキム総書記との会談に意欲を示すなか、米中の首脳は今月に続いて来月も会談…
-BBC Worldから、Kim Jong Un to visit China, says state media。
-This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.
-NHK主要ニュースから、鈴木誠也がパドレスと契約合意 米メディア カブスからFA。
-大リーグ、カブスからフリーエージェントとなっていた鈴木誠也選手が、パドレスと契約に合意したとアメリカの複数のメディアが伝えました。 パドレスはドジャースと同じナショナルリーグ西部地区に所属するチーム…
-BBC Worldから、What you need to know about Rodrigo Duterte’s historic ICC trial。
-The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.
-NHK主要ニュースから、スペイン総選挙 野党が勝利宣言 8年ぶりの政権交代へ。
-11月29日に投票が行われたスペインの総選挙は、開票作業がほぼ終わり、中道右派の最大野党がサンチェス首相率いる中道左派の与党を抑えて第1党になる見通しです。ただ単独で過半数には届かず、地元メディアは、…
-TechCrunchから、India’s Astrobase raises $75M to build SpaceX-style reusable rockets。
-The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.
-BBC Worldから、North Korean barbecue boom points to cash influx from war and cyber-crime。
-A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.
-NHK主要ニュースから、マレーシアの国際空港で22歳の日本人女性が転落死。
-マレーシアの首都クアラルンプール近郊にある国際空港のターミナルで29日、22歳の日本人の女性が転落して死亡し、現地の警察が当時の状況を調べています。
-TechCrunchから、From smart contact lenses to smart bandages, tech is getting closer to the human body。
-Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.
-TechCrunchから、Whatever you do with AI, don’t use it to secretly record your dates。
-A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
-TechCrunchから、Is the newsletter business slowing down?。
-Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.
+NHK主要ニュースから、中国 習主席と北朝鮮 キム総書記の会談始まる。
+北朝鮮のキム・ジョンウン（金正恩）総書記は、習近平国家主席の招きで国賓として中国を訪問し、1日午後に北京に到着しました。キム総書記を歓迎する式典に続き、日本時間の午後6時前からは首脳会談が行われていま…
+BBC Worldから、US judge pauses planned firing squad execution of Fort Hood attacker。
+Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.
+NHK主要ニュースから、【速報中】日本の「書道」 無形文化遺産に登録決定 ユネスコ。
+ユネスコ＝国連教育科学文化機関の政府間委員会は、筆や墨、すずりなどを使って漢字や仮名を伝統的な筆遣いや技法で手書きする日本の「書道」を無形文化遺産に登録することを決めました。
+NHK主要ニュースから、宮城 山中に2人の遺体 身元不明の女性 所持品見つからず。
+宮城県の山中で、横浜市の女子高校生ら2人が遺体で見つかった事件で、このうち身元が分かっていない10代から20代とみられる女性は死後数か月がたっていて、周辺から身元につながる所持品も見つかっていないこと…
+NHK主要ニュースから、自民 第3子以降に1千万円規模の給付検討を提言 人口減少対策で。
+急速な人口減少への対策として、自民党の人口戦略本部は、第3子以降への1000万円規模の給付などを検討すべきだとする提言を高市総理大臣に手渡しました。 本部長を務める下村元文部科学大臣は1000万円規…
+NHK主要ニュースから、【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは。
+ことしの「新語・流行語大賞」が12月1日に発表され、年間大賞にはフィギュアスケートの三浦璃来さんと木原龍一さんのペアの愛称、「りくりゅう」が選ばれました。
+BBC Worldから、Anthropic says it has found theoretical weaknesses in encryption technology。
+It says the results do not have consequences for today’s security systems but raise questions about the future of online security.
+TechCrunchから、India leads Soket’s $27M round after VCs balked at its AI model ambitions。
+Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.
+TechCrunchから、AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst。
+Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.
+BBC Worldから、Nvidia's Huang faces national security questions from Congress over alleged China spy。
+The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.
+BBC Worldから、Pakistan asks Netflix to block Indian content in tit-for-tat move。
+The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.
+TechCrunchから、Eight Sleep offers free replacements after update disables some of its older devices。
+Multiple Eight Sleep users reported this month that their devices have been bricked.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
