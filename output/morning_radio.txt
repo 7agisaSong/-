@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-01
-生成時刻: 19:12:54
+生成日: 2026-12-03
+生成時刻: 02:01:52
 
 おはようございます。
-今日は2026年12月1日、火曜日です。
+今日は2026年12月3日、木曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、中国 習主席と北朝鮮 キム総書記の会談始まる。
-北朝鮮のキム・ジョンウン（金正恩）総書記は、習近平国家主席の招きで国賓として中国を訪問し、1日午後に北京に到着しました。キム総書記を歓迎する式典に続き、日本時間の午後6時前からは首脳会談が行われていま…
-BBC Worldから、US judge pauses planned firing squad execution of Fort Hood attacker。
-Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.
-NHK主要ニュースから、【速報中】日本の「書道」 無形文化遺産に登録決定 ユネスコ。
-ユネスコ＝国連教育科学文化機関の政府間委員会は、筆や墨、すずりなどを使って漢字や仮名を伝統的な筆遣いや技法で手書きする日本の「書道」を無形文化遺産に登録することを決めました。
-NHK主要ニュースから、宮城 山中に2人の遺体 身元不明の女性 所持品見つからず。
-宮城県の山中で、横浜市の女子高校生ら2人が遺体で見つかった事件で、このうち身元が分かっていない10代から20代とみられる女性は死後数か月がたっていて、周辺から身元につながる所持品も見つかっていないこと…
-NHK主要ニュースから、自民 第3子以降に1千万円規模の給付検討を提言 人口減少対策で。
-急速な人口減少への対策として、自民党の人口戦略本部は、第3子以降への1000万円規模の給付などを検討すべきだとする提言を高市総理大臣に手渡しました。 本部長を務める下村元文部科学大臣は1000万円規…
-NHK主要ニュースから、【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは。
-ことしの「新語・流行語大賞」が12月1日に発表され、年間大賞にはフィギュアスケートの三浦璃来さんと木原龍一さんのペアの愛称、「りくりゅう」が選ばれました。
-BBC Worldから、Anthropic says it has found theoretical weaknesses in encryption technology。
-It says the results do not have consequences for today’s security systems but raise questions about the future of online security.
-TechCrunchから、India leads Soket’s $27M round after VCs balked at its AI model ambitions。
-Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.
-TechCrunchから、AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst。
-Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.
-BBC Worldから、Nvidia's Huang faces national security questions from Congress over alleged China spy。
-The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.
-BBC Worldから、Pakistan asks Netflix to block Indian content in tit-for-tat move。
-The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.
-TechCrunchから、Eight Sleep offers free replacements after update disables some of its older devices。
-Multiple Eight Sleep users reported this month that their devices have been bricked.
+TechCrunchから、Android’s new voice broadcasting feature could make noisy places more accessible。
+Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.
+TechCrunchから、Nvidia CEO Jensen Huang’s hearing in a word: Yikes。
+In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.
+BBC Worldから、German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says。
+Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.
+NHK主要ニュースから、小惑星の砂から生命に不可欠なリンの化合物を検出。
+NASA＝アメリカ航空宇宙局の探査機が持ち帰った小惑星の砂から、生命に不可欠なリンの化合物が検出されたと、日本を中心とする国際研究グループが発表しました。グループによりますと、こうした化合物が地球外の…
+TechCrunchから、Instagram cracks down on undisclosed realistic AI-generated content。
+AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.
+NHK主要ニュースから、公明 安保3文書改定めぐり政府への提言案まとめる。
+安全保障関連の3文書の改定をめぐり、公明党は焦点の1つとなる防衛費について持続可能な防衛力整備を支える安定財源を確実に確保するよう求めるなどとした政府への提言の案をまとめました。
+MusicRadarから、Who’s the biggest artist in the world? Bad Bunny? Taylor Swift? Drake? It depends on who you ask…。
+Answer differs depending on the platform
+BBC Worldから、Rubio warns Ukraine war risks spreading into other countries。
+The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.
+MusicRadarから、Raye’s billion-streamed hit is a wedding song favourite – and she doesn’t care if it’s misunderstood。
+“I did not expect it to completely rip into all the charts the way it did”
+NHK主要ニュースから、ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも。
+インターネットの大手検索サイトでことし最も検索数が伸びた人物や作品などを表彰する「検索大賞」が発表され、フィギュアスケートの三浦璃来選手と木原龍一選手のペアの愛称、“りくりゅう”が大賞に選ばれたほか、…
+NHK主要ニュースから、滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す。
+滋賀県日野町で起きた強盗殺人事件の再審＝やり直しの裁判に向け、検察が新たな証拠を開示した際、弁護団に対し第三者に提供するなどの目的外使用の禁止に留意するよう文書で伝えていたことが関係者への取材でわかり…
+BBC Worldから、South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town。
+Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
