@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-03
-生成時刻: 02:01:52
+生成日: 2026-12-04
+生成時刻: 06:11:53
 
 おはようございます。
-今日は2026年12月3日、木曜日です。
+今日は2026年12月4日、金曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-TechCrunchから、Android’s new voice broadcasting feature could make noisy places more accessible。
-Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.
-TechCrunchから、Nvidia CEO Jensen Huang’s hearing in a word: Yikes。
-In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.
-BBC Worldから、German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says。
-Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.
-NHK主要ニュースから、小惑星の砂から生命に不可欠なリンの化合物を検出。
-NASA＝アメリカ航空宇宙局の探査機が持ち帰った小惑星の砂から、生命に不可欠なリンの化合物が検出されたと、日本を中心とする国際研究グループが発表しました。グループによりますと、こうした化合物が地球外の…
-TechCrunchから、Instagram cracks down on undisclosed realistic AI-generated content。
-AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.
-NHK主要ニュースから、公明 安保3文書改定めぐり政府への提言案まとめる。
-安全保障関連の3文書の改定をめぐり、公明党は焦点の1つとなる防衛費について持続可能な防衛力整備を支える安定財源を確実に確保するよう求めるなどとした政府への提言の案をまとめました。
-MusicRadarから、Who’s the biggest artist in the world? Bad Bunny? Taylor Swift? Drake? It depends on who you ask…。
-Answer differs depending on the platform
-BBC Worldから、Rubio warns Ukraine war risks spreading into other countries。
-The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.
-MusicRadarから、Raye’s billion-streamed hit is a wedding song favourite – and she doesn’t care if it’s misunderstood。
-“I did not expect it to completely rip into all the charts the way it did”
-NHK主要ニュースから、ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも。
-インターネットの大手検索サイトでことし最も検索数が伸びた人物や作品などを表彰する「検索大賞」が発表され、フィギュアスケートの三浦璃来選手と木原龍一選手のペアの愛称、“りくりゅう”が大賞に選ばれたほか、…
-NHK主要ニュースから、滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す。
-滋賀県日野町で起きた強盗殺人事件の再審＝やり直しの裁判に向け、検察が新たな証拠を開示した際、弁護団に対し第三者に提供するなどの目的外使用の禁止に留意するよう文書で伝えていたことが関係者への取材でわかり…
-BBC Worldから、South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town。
-Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.
+BBC Worldから、Jensen Huang says AI chips were smuggled into China in bruising Senate hearing。
+The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.
+NHK主要ニュースから、消費税 定数削減 野党は並行審議認めず 会期延長の見方も。
+国会の会期末が迫る中、与党側は、参議院で食料品の消費税減税関連法案の審議を積み重ねるとともに、衆議院議員の定数削減法案を早期に審議入りさせ、ともに会期内に成立させたい考えです。 これに対し野党側は、…
+TechCrunchから、The most important indicator in AI hasn’t turned red yet。
+Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.
+TechCrunchから、Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling。
+Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.
+NHK主要ニュースから、エヌビディアCEO 半導体のう回輸出の可能性を認める。
+アメリカの半導体大手、「エヌビディア」のジェンスン・フアンCEOが連邦議会上院の公聴会で証言し、「当社の半導体が搭載されたコンピューターが密輸されていると考えている」と述べ、先端半導体が中国にう回輸出…
+NHK主要ニュースから、安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も。
+安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ、こうした基本理念の維持が重要だという認識を示す方向で調整して…
+BBC Worldから、Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack。
+Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.
+TechCrunchから、YouTube TV’s base plan price is increasing by $7。
+The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.
+NHK主要ニュースから、片山財務相がベッセント長官と会談 為替など高い警戒感で一致。
+外国為替市場で円安が進む中、片山財務大臣は3日夜、アメリカのベッセント財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致しました。
+TechCrunchから、Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain。
+Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.
+BBC Worldから、China seeks to regulate relationships between humans and robots。
+The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".
+BBC Worldから、Ethiopia backs plans for Prime Minister Abiy to become president。
+Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
