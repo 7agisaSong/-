@@ -1,6 +1,6 @@
 朝のラジオ原稿
 生成日: 2026-12-04
-生成時刻: 06:11:53
+生成時刻: 19:49:23
 
 おはようございます。
 今日は2026年12月4日、金曜日です。
@@ -9,30 +9,30 @@
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
+MusicRadarから、Everything Everything take us deep inside the savage world of Poison Pop。
+We speak to the electronic indie foursome, whose latest record tackles 21st-century dopamine addiction head-on via some of the angriest sounds the band have laid down in years
+NHK主要ニュースから、“ロシア西部の核関連施設で火災 5人死亡” 国営通信。
+ロシア西部の核関連施設で火災が発生し、5人が死亡したとロシア国営のタス通信が4日、伝えました。外部の環境や住民への影響はないとしています。
+NHK主要ニュースから、ゼレンスキー大統領“ロシアの軍産複合体施設を長距離攻撃”。
+ウクライナのゼレンスキー大統領は4日、SNSへの投稿でロシア西部のニジェゴロド州と南部クラスノダール地方にある軍産複合体の施設に対し長距離攻撃を行ったことを明らかにしました。 ロシアがミサイルなどの…
+NHK主要ニュースから、大阪 藤井寺 長屋から燃え広がる火事 消防“病院搬送者なし”。
+4日夕方、大阪・藤井寺市の長屋から火が出て消防が消火活動を続けています。火の勢いはおさまりつつあり、消防によりますと長屋の居住者とは全員連絡がとれ、病院に搬送した人もいないということです。
+NHK主要ニュースから、健康診断予約システムに不正アクセス 保険証番号など漏えい。
+企業に健康管理システムを提供している「バリューHR」は、健康診断の予約システムが不正アクセスを受け、予約者の保険証の番号など12万8000人分あまりが漏えいしたと発表しました。
+BBC Worldから、Five dead in serious incident at Russian nuclear centre, officials say。
+A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.
+MusicRadarから、Quiz This The Way To Amarillo? It's MusicRadar's Quiz of the Week #33!。
+Think you know your music? Test your might with our round up of this week's hottest music news
+TechCrunchから、A former textile factory in Lithuania aims to become Europe’s largest tech campus。
+Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.
+NHK主要ニュースから、福岡空港の新しい管制塔などの建設現場にJIS不適合生コン使用。
+福岡県の麻生コンクリート工業が製造・出荷したJIS＝日本産業規格に不適合の生コンクリートが、福岡空港の新しい管制塔などの建設現場で使われていたことが国土交通省への取材で分かりました。国などは会社に対し…
 BBC Worldから、Jensen Huang says AI chips were smuggled into China in bruising Senate hearing。
-The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.
-NHK主要ニュースから、消費税 定数削減 野党は並行審議認めず 会期延長の見方も。
-国会の会期末が迫る中、与党側は、参議院で食料品の消費税減税関連法案の審議を積み重ねるとともに、衆議院議員の定数削減法案を早期に審議入りさせ、ともに会期内に成立させたい考えです。 これに対し野党側は、…
-TechCrunchから、The most important indicator in AI hasn’t turned red yet。
-Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.
-TechCrunchから、Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling。
-Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.
-NHK主要ニュースから、エヌビディアCEO 半導体のう回輸出の可能性を認める。
-アメリカの半導体大手、「エヌビディア」のジェンスン・フアンCEOが連邦議会上院の公聴会で証言し、「当社の半導体が搭載されたコンピューターが密輸されていると考えている」と述べ、先端半導体が中国にう回輸出…
-NHK主要ニュースから、安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も。
-安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ、こうした基本理念の維持が重要だという認識を示す方向で調整して…
-BBC Worldから、Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack。
-Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.
-TechCrunchから、YouTube TV’s base plan price is increasing by $7。
-The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.
-NHK主要ニュースから、片山財務相がベッセント長官と会談 為替など高い警戒感で一致。
-外国為替市場で円安が進む中、片山財務大臣は3日夜、アメリカのベッセント財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致しました。
-TechCrunchから、Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain。
-Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.
-BBC Worldから、China seeks to regulate relationships between humans and robots。
-The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".
-BBC Worldから、Ethiopia backs plans for Prime Minister Abiy to become president。
-Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.
+The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.
+BBC Worldから、US 'concerned' by reported plans to extend BBC licence fee to streaming platforms。
+The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.
+BBC Worldから、Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder。
+The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
