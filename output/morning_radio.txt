@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-05
-生成時刻: 12:08:33
+生成日: 2026-12-06
+生成時刻: 11:47:14
 
 おはようございます。
-今日は2026年12月5日、土曜日です。
+今日は2026年12月6日、日曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、米エヌビディア「内部統制に重大不備」四半期報告書提出できず。
-アメリカの半導体大手「エヌビディア」は、ジェンスン・フアンCEOと中国の情報機関の協力者とされる女性との関係や半導体の輸出管理規則に違反していたかどうか調査を継続するなか、「内部統制に重大な不備があっ…
-NHK主要ニュースから、神奈川 横須賀の住宅で火事 1人暮らしの70歳の男性死亡。
-5日朝、神奈川県横須賀市の住宅で火事があり、この家に住む70歳の男性1人が救助されましたがその後、死亡しました。警察は、火事の原因を調べています。
-NHK主要ニュースから、政府 社会支える「エッセンシャルサービス」にAI導入加速へ。
-社会でのさらなるAIの活用に向けて政府は、今後取り組むべき施策の方向性などをまとめた行動計画を、近く公表します。この中では、特に医療や防災といった社会を維持するのに不可欠な「エッセンシャルサービス」に…
-BBC Worldから、Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress。
-The US president called chips "the most powerful weapon in the world" and said Huang must be protected.
-NHK主要ニュースから、「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難。
-イギリスとフランスの首脳がウクライナでの戦闘の長期化を話し合ったとする記録を、ロシアメディアなどが報じたことについて、両政府は、ロシアによる偽情報だとして強く非難しました。
-TechCrunchから、In new SEC filing, Nvidia faults its own bosses as Huang probe continues。
-Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
-NHK主要ニュースから、トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑。
-アメリカの1期目のトランプ政権で大統領補佐官を務め、機密情報を違法に取り扱った罪に問われたジョン・ボルトン氏に対し、裁判所は禁錮6か月の実刑判決を言い渡しました。
-TechCrunchから、OpenAI’s annualized revenue reportedly hovers at $50B。
-Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
-BBC Worldから、Ex-Trump adviser John Bolton jailed for mishandling classified material。
-Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.
-TechCrunchから、Yo is back to remind us of a time when the internet was fun。
-Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
-TechCrunchから、TSMC adds $100B to Arizona factory because everyone is thirsty for chips。
-You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.
-TechCrunchから、OpenAI is restricting its independent evaluators, Apollo Research exec says。
-OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
+NHK主要ニュースから、九州北部で大雨 土砂災害や川の氾濫低い土地の浸水に厳重警戒。
+前線の影響で、九州北部には発達した雨雲がかかり、1時間に80ミリ以上の猛烈な雨が降ったところがあります。これまでの大雨で福岡県と佐賀県ではレベル4の危険警報が発表されている地域があり、土砂災害や低い土…
+NHK主要ニュースから、前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが。
+前橋市によりますと、地下水路にいることが確認されていたクマがわなにかからず、6日朝までに外に逃げ出したことがわかりました。周辺で相次いで2人がクマに襲われてけがをし、市などが注意を呼びかけています。
+NHK主要ニュースから、【配信中】広い範囲で大気不安定 各地の様子は。
+気象庁によりますと、日本海から東日本にのびる低気圧を伴った前線に向かって暖かく湿った空気が流れ込んでいる影響で、西日本と東日本では大気の状態が非常に不安定になっています。各地の様子を配信しています。
+NHK主要ニュースから、福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁。
+気象庁は、 ▽福岡県の福岡地方と北九州地方、筑豊地方、筑後地方、 ▽大分県北部、 ▽佐賀県南部では 今後3時間以内に線状降水帯が発生する可能性が高まっているとして、午前7時19分、「線状降水帯直前予測…
+BBC Worldから、Three foreigners among eight killed in militant attack on Pakistan mine。
+Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.
+BBC Worldから、US military executes Fort Hood attacker by firing squad。
+The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
+NHK主要ニュースから、SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か。
+海外のSNSのアカウントから、中国人などを名乗って日本への渡航を取りやめたりためらったりするといった内容の日本語での投稿が相次いで拡散されています。投稿は、東京 中央区のJR馬喰町駅で女子大学生がホー…
+BBC Worldから、Luigi Mangione's lawyers ask for 25-year maximum prison sentence。
+Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.
+TechCrunchから、OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’。
+OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
+BBC Worldから、Pilot rescued after US fighter jet downed in Strait of Hormuz。
+Donald Trump says the pilot "is in great shape" and "nobody knows exactly what happened to the plane".
+TechCrunchから、YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts。
+YouTube stopped short of removing or fully demonetizing AI-generated music.
+TechCrunchから、XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package。
+The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
