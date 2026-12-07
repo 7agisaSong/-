@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-06
-生成時刻: 11:47:14
+生成日: 2026-12-07
+生成時刻: 11:54:19
 
 おはようございます。
-今日は2026年12月6日、日曜日です。
+今日は2026年12月7日、月曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、九州北部で大雨 土砂災害や川の氾濫低い土地の浸水に厳重警戒。
-前線の影響で、九州北部には発達した雨雲がかかり、1時間に80ミリ以上の猛烈な雨が降ったところがあります。これまでの大雨で福岡県と佐賀県ではレベル4の危険警報が発表されている地域があり、土砂災害や低い土…
-NHK主要ニュースから、前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが。
-前橋市によりますと、地下水路にいることが確認されていたクマがわなにかからず、6日朝までに外に逃げ出したことがわかりました。周辺で相次いで2人がクマに襲われてけがをし、市などが注意を呼びかけています。
-NHK主要ニュースから、【配信中】広い範囲で大気不安定 各地の様子は。
-気象庁によりますと、日本海から東日本にのびる低気圧を伴った前線に向かって暖かく湿った空気が流れ込んでいる影響で、西日本と東日本では大気の状態が非常に不安定になっています。各地の様子を配信しています。
-NHK主要ニュースから、福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁。
-気象庁は、 ▽福岡県の福岡地方と北九州地方、筑豊地方、筑後地方、 ▽大分県北部、 ▽佐賀県南部では 今後3時間以内に線状降水帯が発生する可能性が高まっているとして、午前7時19分、「線状降水帯直前予測…
-BBC Worldから、Three foreigners among eight killed in militant attack on Pakistan mine。
-Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.
-BBC Worldから、US military executes Fort Hood attacker by firing squad。
-The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
-NHK主要ニュースから、SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か。
-海外のSNSのアカウントから、中国人などを名乗って日本への渡航を取りやめたりためらったりするといった内容の日本語での投稿が相次いで拡散されています。投稿は、東京 中央区のJR馬喰町駅で女子大学生がホー…
-BBC Worldから、Luigi Mangione's lawyers ask for 25-year maximum prison sentence。
-Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.
-TechCrunchから、OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’。
-OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
-BBC Worldから、Pilot rescued after US fighter jet downed in Strait of Hormuz。
-Donald Trump says the pilot "is in great shape" and "nobody knows exactly what happened to the plane".
-TechCrunchから、YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts。
-YouTube stopped short of removing or fully demonetizing AI-generated music.
-TechCrunchから、XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package。
-The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.
+NHK主要ニュースから、鹿児島市 4つの地区に避難指示。
+鹿児島市は、土砂災害の危険性が非常に高くなっているとして7日午前11時すぎ、中央地域、伊敷地域、吉野地域、そして桜島地域の2万25世帯、3万6910人に避難指示を出しました。
+BBC Worldから、Eisenkot says he's ready to form Israeli government。
+His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
+BBC Worldから、Fighter jet downed near Hormuz was 'friendly fire' incident, US military says。
+The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
+NHK主要ニュースから、イスラエル最大野党党首 連立政権できると大統領に報告。
+イスラエルで大統領の要請を受けて、次の政権の樹立に向けた連立協議を行ってきた最大野党「ヤシャル」のアイゼンコット党首が6日、政権を樹立できることを大統領に報告しました。これを受けて近く議会で信任投票が…
+TechCrunchから、Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation。
+Anything is recommending that its app-building customers migrate to rival Replit.
+NHK主要ニュースから、前線は8日にかけて停滞 午後から再び雨が強まるおそれ。
+前線の影響で、6日は九州北部を中心に大雨となりました。7日も広い範囲で大気の状態が不安定になっていて午後からは再び雨が強まる見込みです。前線は8日にかけて停滞する見込みで、大雨となった地域では土砂災害…
+TechCrunchから、SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing。
+This was probably inevitable.
+TechCrunchから、Attorney General Todd Blanche doesn’t think Nvidia committed any crimes。
+The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.
+NHK主要ニュースから、安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し。
+安全保障関連の3文書の改定で、与党と防衛省が防衛費そのものを十分に確保したいとする中、政府内では関連経費の対象を拡大することが検討されています。防衛費をめぐる政府・与党内の調整は今週、大詰めを迎える見…
+NHK主要ニュースから、今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ。
+国会の会期末が5日後に迫る中、与党側は食料品の消費税減税関連法案の成立に全力を挙げ、引き続き野党に賛同を呼びかける方針です。これに対して野党側は法案を修正するよう求めるなど、与野党の隔たりは埋まってお…
+BBC Worldから、Democratic Senate leader Chuck Schumer will not seek re-election in 2028。
+The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
+TechCrunchから、TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis。
+Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
