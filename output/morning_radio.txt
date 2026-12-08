@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-07
-生成時刻: 11:54:19
+生成日: 2026-12-08
+生成時刻: 16:17:49
 
 おはようございます。
-今日は2026年12月7日、月曜日です。
+今日は2026年12月8日、火曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、鹿児島市 4つの地区に避難指示。
-鹿児島市は、土砂災害の危険性が非常に高くなっているとして7日午前11時すぎ、中央地域、伊敷地域、吉野地域、そして桜島地域の2万25世帯、3万6910人に避難指示を出しました。
-BBC Worldから、Eisenkot says he's ready to form Israeli government。
-His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
-BBC Worldから、Fighter jet downed near Hormuz was 'friendly fire' incident, US military says。
-The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
-NHK主要ニュースから、イスラエル最大野党党首 連立政権できると大統領に報告。
-イスラエルで大統領の要請を受けて、次の政権の樹立に向けた連立協議を行ってきた最大野党「ヤシャル」のアイゼンコット党首が6日、政権を樹立できることを大統領に報告しました。これを受けて近く議会で信任投票が…
-TechCrunchから、Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation。
-Anything is recommending that its app-building customers migrate to rival Replit.
-NHK主要ニュースから、前線は8日にかけて停滞 午後から再び雨が強まるおそれ。
-前線の影響で、6日は九州北部を中心に大雨となりました。7日も広い範囲で大気の状態が不安定になっていて午後からは再び雨が強まる見込みです。前線は8日にかけて停滞する見込みで、大雨となった地域では土砂災害…
-TechCrunchから、SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing。
-This was probably inevitable.
-TechCrunchから、Attorney General Todd Blanche doesn’t think Nvidia committed any crimes。
-The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.
-NHK主要ニュースから、安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し。
-安全保障関連の3文書の改定で、与党と防衛省が防衛費そのものを十分に確保したいとする中、政府内では関連経費の対象を拡大することが検討されています。防衛費をめぐる政府・与党内の調整は今週、大詰めを迎える見…
-NHK主要ニュースから、今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ。
-国会の会期末が5日後に迫る中、与党側は食料品の消費税減税関連法案の成立に全力を挙げ、引き続き野党に賛同を呼びかける方針です。これに対して野党側は法案を修正するよう求めるなど、与野党の隔たりは埋まってお…
-BBC Worldから、Democratic Senate leader Chuck Schumer will not seek re-election in 2028。
-The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
-TechCrunchから、TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis。
-Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+NHK主要ニュースから、8年前の富山の交番襲撃2人殺害事件で死刑判決 30歳元自衛官に。
+8年前、富山市の交番で警察官を殺害し、奪った拳銃で近くにいた警備員を殺害したとして強盗殺人などの罪に問われた元自衛官の差し戻しの裁判で、富山地方裁判所は、検察の求刑どおり死刑を言い渡しました。5年前の…
+NHK主要ニュースから、自衛隊 20代3等陸尉「私的な訓練」参加後に死亡 体に多数の傷。
+長野県松本市でことし9月、陸上自衛隊の20代の隊員が「私的な訓練」と称したほかの隊員らとの集まりに参加し、その後、死亡していたことが分かりました。体にはむちや竹刀によるものとみられる多数の傷があり、警…
+NHK主要ニュースから、小泉防衛相 妻の人身事故で被害者と家族に謝罪 救助に謝意。
+小泉防衛大臣は妻の滝川クリステルさんが人身事故を起こしたことを受けて被害者と家族に謝罪するとともに、救助に当たった人たちに謝意を示しました。
+BBC Worldから、Two years after Assad, optimism gives way to realism in Syria。
+It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.
+NHK主要ニュースから、ロンドン中心部にバンクシー新作 マイケル・ケインさんを追悼。
+鋭い社会風刺画で知られる正体不明のアーティスト、バンクシーが手がけた、イギリスを代表する俳優、マイケル・ケインさんを追悼する作品が、ロンドンの中心部に現れました。
+BBC Worldから、Ethiopian athlete Frehiwot Gesese found dead at 20。
+Global and Ethiopian athletics bodies mourned her "tragic death", the cause and circumstances of which have not been confirmed.
+BBC Worldから、North Koreans told to use app to donate for warships。
+North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.
+BBC Worldから、Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down。
+The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.
+NHK主要ニュースから、米誌フォーブス「世界で最も影響力ある女性」1位に高市総理。
+アメリカの経済誌フォーブスの「世界で最も影響力がある女性」の1位に高市総理大臣が選ばれました。ことし2月の衆議院選挙で圧勝し、「自らの強硬路線の信任を得た」などと評価しています。
+BBC Worldから、'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy。
+Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.
+MusicRadarから、Amy Allen on how she fitted in when she started writing songs with Olivia Rodrigo and Dan Nigro。
+"It was a bit of an unknown for me because I hadn't worked with two people who work as closely together as Olivia and Dan," she admits
+TechCrunchから、Instinct and DoorDash team up for agent-led deliveries。
+Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
