@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-09
-生成時刻: 15:11:18
+生成日: 2026-12-10
+生成時刻: 18:58:27
 
 おはようございます。
-今日は2026年12月9日、水曜日です。
+今日は2026年12月10日、木曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、【速報中】日本航空 全日空システム障害 チェックインなど影響。
-日本航空によりますと、国内の複数の空港で、搭乗口のシステムなどに障害が発生し、このうち、羽田空港では一部の機械でチェックインを見合わせていて、複数の便で遅れが出る可能性があるということです。 また、…
-NHK主要ニュースから、参議院 野党5党 消費税減税法案“議論深まらず さらに審議を”。
-国会の会期末が3日後に迫る中、参議院で審議が続いている食料品の消費税減税関連法案をめぐって、参議院の野党5党の国会対策委員長が会談しました。そして、関文部科学大臣の政治資金パーティーに関する質疑に時間…
-NHK主要ニュースから、広島 安佐南区 歯科医院で「拳銃で撃たれた」と通報 2人死亡。
-9日午前、広島市の歯科医院で「拳銃で撃たれた」と通報があり、建物の中で男性2人の死亡が確認され、近くで拳銃のようなものが見つかりました。警察によりますと、死亡した1人は院長とみられ、警察は現場の状況な…
-NHK主要ニュースから、浪江町 特定帰還居住区域一部 来年度末まで避難指示解除目指す。
-東京電力福島第一原発の事故に伴う避難指示が続く福島県浪江町で、先行して除染などが進められてきた「特定帰還居住区域」の一部について、町が来年度末までに避難指示の解除を目指す方針を固めたことが関係者への取…
-NHK主要ニュースから、陸自隊員「私的な訓練」後に死亡 “血圧安定で病院搬送せず”。
-長野県松本市で陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、ほかの参加者がすぐに病院に連れて行かなかった理由について、「血圧が安定していたのでマットを敷いて休ませ…
-MusicRadarから、How PinkPantheress and Zara Larsson created one of 2026’s biggest hits "completely remotely"。
-“PinkPantheress is a law unto herself,” says Oscar Scheller. “I never question any of her logic; I just think she’s a genius
-TechCrunchから、Elon Musk’s Tesla-SpaceX mega-merger was never going to add up。
-A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
-TechCrunchから、Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers。
-Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.
-TechCrunchから、Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round。
-Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.
-TechCrunchから、Vevo is shutting down in 2027。
-Artists’ music videos will continue to be accessible through their official YouTube channels.
-TechCrunchから、Making sense of Silicon Valley’s fears of broken web encryption。
-Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.
-BBC Worldから、Batman and Daredevil comic book author Frank Miller dies at 69。
-Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
+BBC Worldから、Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal。
+Huang's conduct has led to several investigations into Nvidia's operations.
+NHK主要ニュースから、陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も。
+陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、ほかの隊員らが今回の「私的な訓練」では頭に袋をかぶせて尋問に耐える訓練が行われていたと話していること…
+NHK主要ニュースから、福岡県議会 金銭授受問題 「百条委員会」で初の証人尋問。
+福岡県議会の正副議長ポストをめぐる金銭授受問題で、県議会の「百条委員会」の証人尋問が初めて行われました。議員辞職した中尾正幸前副議長は、金銭の授受はなかったと改めて否定する一方で「議長になるためにはい…
+NHK主要ニュースから、青山学院大 原晋監督が来月の箱根駅伝を最後に退任へ。
+正月の箱根駅伝で9回の総合優勝を果たすなど青山学院大の陸上競技部で黄金時代を築いた原晋監督が来月の箱根駅伝を最後に退任する意向を明らかにしました。
+NHK主要ニュースから、食料品の消費税減税法案 あす高市首相に質疑で与野党 正式合意。
+食料品の消費税減税関連法案を審議する参議院の特別委員会は理事懇談会を開き、11日に高市総理大臣に出席を求めて質疑を行うことで与野党が正式に合意しました。 一方、与党側が11日のうちに採決したいと提案…
+NHK主要ニュースから、安全保障3文書の有識者会議 11日に報告書とりまとめへ。
+安全保障関連の3文書の改定に向けて、政府の有識者会議は、11日に報告書をとりまとめる方向で調整しています。 防衛費をめぐっては、国債の発行を前提とせず歳出改革などを行って財源の確保を図り、国民の負担…
+BBC Worldから、Gunmen kill teacher and abduct 25 students in Nigeria school raid。
+The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.
+BBC Worldから、Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM。
+Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.
+TechCrunchから、Nothing plans to be more than a challenger in AI wearables, says Carl Pei。
+Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
+MusicRadarから、“I have zero qualms about the performance of the Katana 15 HX for music production”: MSI Katana 15 HX B14WFK review。
+Can a gaming laptop double as a music production machine? The MSI Katana 15 HX makes a convincing case, as long as you can live with its fan noise
+TechCrunchから、Nvidia just issued a slew of new warnings about problems with its business。
+Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
+BBC Worldから、Why this super El Niño is raising new questions about our changing climate。
+A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
