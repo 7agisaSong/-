@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-10
-生成時刻: 18:58:27
+生成日: 2026-12-11
+生成時刻: 20:10:44
 
 おはようございます。
-今日は2026年12月10日、木曜日です。
+今日は2026年12月11日、金曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-BBC Worldから、Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal。
-Huang's conduct has led to several investigations into Nvidia's operations.
-NHK主要ニュースから、陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も。
-陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、ほかの隊員らが今回の「私的な訓練」では頭に袋をかぶせて尋問に耐える訓練が行われていたと話していること…
-NHK主要ニュースから、福岡県議会 金銭授受問題 「百条委員会」で初の証人尋問。
-福岡県議会の正副議長ポストをめぐる金銭授受問題で、県議会の「百条委員会」の証人尋問が初めて行われました。議員辞職した中尾正幸前副議長は、金銭の授受はなかったと改めて否定する一方で「議長になるためにはい…
-NHK主要ニュースから、青山学院大 原晋監督が来月の箱根駅伝を最後に退任へ。
-正月の箱根駅伝で9回の総合優勝を果たすなど青山学院大の陸上競技部で黄金時代を築いた原晋監督が来月の箱根駅伝を最後に退任する意向を明らかにしました。
-NHK主要ニュースから、食料品の消費税減税法案 あす高市首相に質疑で与野党 正式合意。
-食料品の消費税減税関連法案を審議する参議院の特別委員会は理事懇談会を開き、11日に高市総理大臣に出席を求めて質疑を行うことで与野党が正式に合意しました。 一方、与党側が11日のうちに採決したいと提案…
-NHK主要ニュースから、安全保障3文書の有識者会議 11日に報告書とりまとめへ。
-安全保障関連の3文書の改定に向けて、政府の有識者会議は、11日に報告書をとりまとめる方向で調整しています。 防衛費をめぐっては、国債の発行を前提とせず歳出改革などを行って財源の確保を図り、国民の負担…
-BBC Worldから、Gunmen kill teacher and abduct 25 students in Nigeria school raid。
-The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.
-BBC Worldから、Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM。
-Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.
-TechCrunchから、Nothing plans to be more than a challenger in AI wearables, says Carl Pei。
-Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
-MusicRadarから、“I have zero qualms about the performance of the Katana 15 HX for music production”: MSI Katana 15 HX B14WFK review。
-Can a gaming laptop double as a music production machine? The MSI Katana 15 HX makes a convincing case, as long as you can live with its fan noise
-TechCrunchから、Nvidia just issued a slew of new warnings about problems with its business。
-Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
-BBC Worldから、Why this super El Niño is raising new questions about our changing climate。
-A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
+NHK主要ニュースから、陸自隊員死亡 むちでたたく行為などは数日間繰り返されたか。
+陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、死亡した隊員に対しむちや竹刀でたたくなどの行為は数日間にまたがって繰り返されていた疑いがあることが捜…
+MusicRadarから、Quizzy Like Sunday Morning: It's MusicRadar's Quiz of the Week #34!。
+It's that time again… Test your knowledge of this week's music news with our fiendish top 10 quiz
+MusicRadarから、From yacht rock to Regulate: the Michael McDonald classic that became a hip-hop sample for the ages。
+A sophisticated soul/R&B ballad that kickstarted the singer’s solo career
+NHK主要ニュースから、国会の会期 今月23日まで延長申し入れ 自民 維新。
+国会の会期末を12日に控え、自民・維新両党は、食料品の消費税減税関連法案や衆議院議員の定数削減法案を確実に成立させたいとして、会期を今月23日まで11日間延長するよう衆参両院の議長に申し入れました。
+NHK主要ニュースから、愛媛県沖で不明小型機の機体の一部か 墜落とみて捜索続く。
+11日午前、パイロットの訓練のため3人が搭乗して大分空港を離陸した小型機の行方がわからなくなり、海上保安庁などが捜索したところ、愛媛県の佐田岬の沖合で機体の一部とみられる複数の部品が見つかりました。国…
+NHK主要ニュースから、消費税減税法案 参院特別委で否決 与党側“本会議で成立を”。
+食料品の消費税減税関連法案は参議院の特別委員会で採決が行われ、野党側の反対多数で否決されました。 与党側は、委員会で否決されたものの、法案を本会議で採決し、野党や無所属の議員の賛同を得て可決・成立さ…
+NHK主要ニュースから、高市首相“安保3文書 改定作業を加速”有識者会議の報告受けて。
+高市総理大臣は11日夜、総理大臣官邸で安全保障関連の3文書の改定に向けた政府の有識者会議に出席し、報告書を受け取りました。 このあと高市総理大臣は「安全保障環境の変化を踏まえ、総合的な国力を強化する具…
+BBC Worldから、Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on。
+The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.
+TechCrunchから、AI agent Instinct rolls out its own app ahead of WhatsApp removal。
+Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
+MusicRadarから、Don McLean, American Pie and Vincent singer-songwriter, dies aged 81。
+"I need to sing to people. I need to", he said recently
+TechCrunchから、Ex-special forces founders raise $24.5M to bring military tactics to disasters。
+Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
+BBC Worldから、Cyclone lashes Maldives after triggering floods in Sri Lanka。
+The Maldives has declared a state of national disaster ahead of Cyclone Kaani.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
