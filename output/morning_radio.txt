@@ -1,6 +1,6 @@
 朝のラジオ原稿
 生成日: 2026-12-16
-生成時刻: 00:45:09
+生成時刻: 18:37:58
 
 おはようございます。
 今日は2026年12月16日、水曜日です。
@@ -9,30 +9,30 @@
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-BBC Worldから、Russia and Ukraine begin largest prisoner exchange of the war。
-The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
-TechCrunchから、Nvidia reportedly pauses AI chip shipments to China。
-Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.
-MusicRadarから、Brian Fallon on how he found his first vintage guitar thanks to a US punk icon。
-Fallon tells MusicRadar of the time Brian Baker rocked up in a classic car to take him classic guitar shopping – and he has some advice for vintage gear newbies
-TechCrunchから、Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays。
-The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.
-Google AI Blogから、How scientists really use AI, according to new data。
-Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”
-Apple Newsroomから、Apple Music introduces Selfie Sing。
-Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.
-MusicRadarから、How a classic Hall & Oates hit was created in the ’80s – and why it’s had more than a billion streams。
-“I wondered if it was too happy? Could I think of something a little more complicated?”
-MusicRadarから、Baby Audio’s BA-Connect lets you design the “synth of your dreams” with “51 modules and a blank canvas” – and it's free for a limited time。
-Pitched as an antidote to cookie-cutter, AI-powered music-making, this "open-world" music creation platform is the "biggest launch" in Baby Audio's seven-year history
-TechCrunchから、MetLife confirms data breach after November cyberattack。
-The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.
-MusicRadarから、“My feet are getting a little tired”: Dionne Warwick is retiring from live performance。
-Singer has been a working musician since the early 1960s
-BBC Worldから、Tesla's self-driving system approved for whole of EU。
-Tesla says the approval is a "positive step towards UK release" of the technology, but campaigners have raised safety concerns.
-Google AI Blogから、3 things we learned from 60 million AI interactions。
-Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
+NHK主要ニュースから、「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上。
+運転免許証の画像など個人情報が外部に漏えいした「タイムズカー」を運営するパーク24の西川社長は、オンラインの説明会で陳謝したうえで、来年2月に相談窓口を設置し、必要に応じて弁護士による支援や個別の補償…
+MusicRadarから、David Bowie to be given first UN Global Limelight Award: “Artistic expression can shape a future”。
+But how would he have regarded it?
+NHK主要ニュースから、トレンドマイクロで個人情報が漏えい ぜい弱性悪用の攻撃。
+セキュリティー会社の「トレンドマイクロ」は不正アクセスを受けて、販売代理店などが利用するサイトに登録していた利用者の一部の個人情報が漏えいしたと15日、発表しました。
+NHK主要ニュースから、小沢氏に近い立民参院議員5人が離党届提出 新党設立へ調整。
+立憲民主党の羽田次郎氏ら党所属の参議院議員5人が16日、離党届を提出しました。羽田氏らは小沢一郎元衆議院議員に近く、新党を設立する方向で調整を進めることにしています。
+MusicRadarから、Billy Gibbons salutes 10 great guitarists who have blown his mind: “There’s a secret language to the blues”。
+ZZ Top's guitar legend celebrates his 77th birthday today
+NHK主要ニュースから、兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが。
+16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。 3人は病院に搬送され、警察によりますとこのうち1人は骨盤を折る大けがをしたという…
+TechCrunchから、Vanta lays off 16% of staff, CEO says company got more sluggish as it grew。
+Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.
+BBC Worldから、Trump closes G20 summit saying Putin wants a deal, but Zelensky does not。
+The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
+TechCrunchから、Meta brings Muse to India after forcing Instinct off WhatsApp。
+Muse app will be available only on iOS in India at launch
+NHK主要ニュースから、「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える。
+「私的な訓練」と称した集まりに参加した陸上自衛隊の25歳の隊員が死亡した事件で、防衛省は隊員が死亡したその日のうちに遺族から、「『訓練』への参加を口外したことで隊員が主催者側から金銭を要求されていたよ…
+BBC Worldから、G20 exposes rifts between Trump and allies on Russia。
+The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
+TechCrunchから、Three former Sequoia investors raise $335M to make 20 bets on Indian founders。
+The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
