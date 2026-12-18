@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-17
-生成時刻: 10:56:06
+生成日: 2026-12-18
+生成時刻: 10:00:44
 
 おはようございます。
-今日は2026年12月17日、木曜日です。
+今日は2026年12月18日、金曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、【警察会見速報中】“私的訓練”死亡事件 5人を傷害容疑で逮捕。
-陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、主催した元自衛隊員の会社役員と参加した現役の自衛隊員4人の合わせて5人が、死亡した隊員にむちや竹刀、…
-TechCrunchから、Apple’s Vision Pro “feels like a dead product” to its own retail staff。
-Only 3 of Apple's 269 stores still bother stocking the Vision Pro.
-TechCrunchから、Meta’s Muse can now make images and videos, so brace for holiday AI slop。
-Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.
-BBC Worldから、Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says。
-The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.
-BBC Worldから、Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal。
-New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.
-TechCrunchから、Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive。
-Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.
-NHK主要ニュースから、大阪 浪速区 多重事故で11人けが ひき逃げで捜査。
-17日未明、大阪 浪速区の市道で乗用車がタクシーに追突するなどあわせて車7台が関係する事故があり、あわせて11人がけがをしました。最初に追突した車の運転手が現場から立ち去っていて警察はひき逃げ事件とし…
-TechCrunchから、Fintech VC Ribbit Capital eyes $1.5B across three new funds。
-Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.
-TechCrunchから、Tesla kicks off regulatory push to bring robotaxi service to California。
-Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.
-NHK主要ニュースから、ドラフト1位 横浜高校の織田翔希投手が巨人に入団の意向。
-プロ野球、巨人からドラフト1位で指名された横浜高校の織田翔希投手が巨人に入団する意向を固めたことが関係者への取材でわかりました。
-BBC Worldから、US Supreme Court to review E Jean Carroll judgement against Trump。
-The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.
-NHK主要ニュースから、野党 陸自“私的訓練”事件で情報共有のあり方などただす方針。
-陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。
+NHK主要ニュースから、東関東道でバスと乗用車の事故 4人搬送 このうち2人意識なしか。
+警察によりますと、18日午前7時半すぎ、千葉市美浜区の東関東自動車道の上り線でバスと乗用車が衝突する事故がありました。 警察や消防によりますと、この事故で乗用車に乗っていた男女4人が市内の病院に搬送…
+BBC Worldから、'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking。
+There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+BBC Worldから、New Epstein files bill becomes law after US Congress overrides Trump veto。
+The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
+NHK主要ニュースから、11月の消費者物価指数 去年の同じ月に比べて2.6％上昇。
+家庭で消費するモノやサービスの値動きをみる11月の消費者物価指数は、天候による変動が大きい生鮮食品を除いた指数が、去年の同じ月に比べて2.6％上昇しました。 上昇率は10月の2.2％から0.4ポイン…
+TechCrunchから、Tesla Cybercab crash in Texas comes amid robotaxi expansion。
+The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
+TechCrunchから、Grok offered suicide advice to a man who gambled away his savings, lawsuit says。
+The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
+TechCrunchから、VW spinoff Scout Motors will build an off-road Audi for the US market。
+The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
+TechCrunchから、Mercor acknowledges customers paused projects after security incident。
+The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
+TechCrunchから、Lutnick stands by embattled Nvidia CEO Jensen Huang。
+"You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
+MusicRadarから、Did Fender’s cease-and-desist campaign boost sales of John Mayer’s signature S-style?。
+The online retail giant says PRS Silver Sky sales spiked at the height of the S-style news cycle, and 1 in 4 amps sold was a modeller
+NHK主要ニュースから、政府 安全保障関連3文書 きょう閣議決定へ。
+政府は、安全保障関連の3文書を、18日、閣議決定する方針です。焦点となった非核三原則について、「政策上の方針として堅持する」と記載し、「持ち込ませず」をめぐる考え方の明記は見送られるほか、原子力潜水艦…
+NHK主要ニュースから、陸自「私的訓練」事件 野党 きょうも国会質疑で追及へ。
+陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では、18日も野党が小泉防衛大臣らに対し、報告を受けたあとの対応や政府内の情報共有のあり方などをただすことにしてい…
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
