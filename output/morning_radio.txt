@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-18
-生成時刻: 10:00:44
+生成日: 2026-12-19
+生成時刻: 09:54:47
 
 おはようございます。
-今日は2026年12月18日、金曜日です。
+今日は2026年12月19日、土曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、東関東道でバスと乗用車の事故 4人搬送 このうち2人意識なしか。
-警察によりますと、18日午前7時半すぎ、千葉市美浜区の東関東自動車道の上り線でバスと乗用車が衝突する事故がありました。 警察や消防によりますと、この事故で乗用車に乗っていた男女4人が市内の病院に搬送…
-BBC Worldから、'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking。
-There has been an explosion in hacking in the last two months, hitting services and big brands alike.
-BBC Worldから、New Epstein files bill becomes law after US Congress overrides Trump veto。
-The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
-NHK主要ニュースから、11月の消費者物価指数 去年の同じ月に比べて2.6％上昇。
-家庭で消費するモノやサービスの値動きをみる11月の消費者物価指数は、天候による変動が大きい生鮮食品を除いた指数が、去年の同じ月に比べて2.6％上昇しました。 上昇率は10月の2.2％から0.4ポイン…
-TechCrunchから、Tesla Cybercab crash in Texas comes amid robotaxi expansion。
-The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
-TechCrunchから、Grok offered suicide advice to a man who gambled away his savings, lawsuit says。
-The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
-TechCrunchから、VW spinoff Scout Motors will build an off-road Audi for the US market。
-The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
-TechCrunchから、Mercor acknowledges customers paused projects after security incident。
-The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
-TechCrunchから、Lutnick stands by embattled Nvidia CEO Jensen Huang。
-"You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
-MusicRadarから、Did Fender’s cease-and-desist campaign boost sales of John Mayer’s signature S-style?。
-The online retail giant says PRS Silver Sky sales spiked at the height of the S-style news cycle, and 1 in 4 amps sold was a modeller
-NHK主要ニュースから、政府 安全保障関連3文書 きょう閣議決定へ。
-政府は、安全保障関連の3文書を、18日、閣議決定する方針です。焦点となった非核三原則について、「政策上の方針として堅持する」と記載し、「持ち込ませず」をめぐる考え方の明記は見送られるほか、原子力潜水艦…
-NHK主要ニュースから、陸自「私的訓練」事件 野党 きょうも国会質疑で追及へ。
-陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では、18日も野党が小泉防衛大臣らに対し、報告を受けたあとの対応や政府内の情報共有のあり方などをただすことにしてい…
+BBC Worldから、'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony。
+The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
+BBC Worldから、US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster。
+Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.
+BBC Worldから、Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO。
+Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
+TechCrunchから、a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse。
+Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
+TechCrunchから、Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates。
+In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
+TechCrunchから、EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension。
+The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
+BBC Worldから、Ukraine strikes Russian bridge to Crimea, Russia says。
+Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+TechCrunchから、Anthropic wants to pace AI development. Wall Street is betting on acceleration.。
+Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
+BBC Worldから、Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial。
+"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
+TechCrunchから、TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt。
+In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
+MusicRadarから、“Heartbroken”: Sex Pistols cancel final dates of their (final?) tour。
+Steve Jones hasn’t recovered in time
+MusicRadarから、Kanye West and Marshall Jefferson settle lawsuit over uncleared Move Your Body sample。
+Dispute had been drawn out for over four years
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
