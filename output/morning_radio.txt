@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-19
-生成時刻: 09:54:47
+生成日: 2026-12-20
+生成時刻: 09:04:49
 
 おはようございます。
-今日は2026年12月19日、土曜日です。
+今日は2026年12月20日、日曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-BBC Worldから、'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony。
-The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
-BBC Worldから、US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster。
-Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.
-BBC Worldから、Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO。
-Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
-TechCrunchから、a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse。
-Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
-TechCrunchから、Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates。
-In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
-TechCrunchから、EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension。
-The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
-BBC Worldから、Ukraine strikes Russian bridge to Crimea, Russia says。
-Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
-TechCrunchから、Anthropic wants to pace AI development. Wall Street is betting on acceleration.。
-Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
-BBC Worldから、Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial。
-"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
-TechCrunchから、TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt。
-In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
-MusicRadarから、“Heartbroken”: Sex Pistols cancel final dates of their (final?) tour。
-Steve Jones hasn’t recovered in time
-MusicRadarから、Kanye West and Marshall Jefferson settle lawsuit over uncleared Move Your Body sample。
-Dispute had been drawn out for over four years
+NHK主要ニュースから、雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め。
+20日から21日にかけて関東甲信や静岡県の山沿いを中心に大雪となるおそれがあることを受けて、一部の交通機関では運休などを予定しています。
+NHK主要ニュースから、【動画】関東甲信で大雪予報 東京23区で積雪か 気象予報士解説。
+本州の南を進む低気圧の影響で、20日昼過ぎから21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。 20日の「おはよう日本」で放…
+MusicRadarから、“The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review。
+Yamaha expands on its Electronic Acoustic Drum range for the second time in 2026 with a feature-packed new addition
+NHK主要ニュースから、中国主導で設立「世界AI協力機構」運営開始。
+中国が主導して設立したAIの国際的な協力組織の運営が正式に始まり、王毅外相はAIの安全を保障する枠組みなどを共同で構築する必要性を訴えました。
+TechCrunchから、Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban。
+NYC passed a separate ban on December 12.
+NHK主要ニュースから、東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意。
+本州の南を進む低気圧の影響で20日昼過ぎから21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。気象庁は交通への影響に十分注意する…
+TechCrunchから、FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’。
+An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+NHK主要ニュースから、陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか。
+陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、逮捕された元自衛隊員らが、死亡した隊員に「訓練中のけがなどについて主催者側は責任を負わない」とする趣旨の「同意書」を…
+TechCrunchから、Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?。
+Anthropic said, "We expect this approach to be unpopular."
+BBC Worldから、Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel。
+The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
+BBC Worldから、Anglo American copper mine in Chile ordered to suspend operations after spill。
+Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
+TechCrunchから、The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free。
+For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
