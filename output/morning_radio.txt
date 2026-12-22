@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-21
-生成時刻: 09:44:58
+生成日: 2026-12-22
+生成時刻: 11:53:26
 
 おはようございます。
-今日は2026年12月21日、月曜日です。
+今日は2026年12月22日、火曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、【最新】関東甲信 雪のピーク過ぎる 路面凍結 交通影響に注意。
-前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まり、20日は、東京の都心など各地で初雪が観測されました。 関東甲信の雪のピークは過ぎましたが、厳しい冷え込みで路面が凍結している可能性もあり、通勤…
-BBC Worldから、Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says。
-Services across the bridge have been suspended as officials inspect the structure for damage.
-NHK主要ニュースから、雪 鉄道や空の便など交通機関の状況は 予防的通行止めも。
-前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まり、20日は東京の都心など各地で初雪が観測されました。関東甲信の雪のピークは過ぎましたが、一部の交通機関に影響が出ています。
-TechCrunchから、‘Dune’ director says ‘there’s no AI in the film’。
-"If it replaces human creativity, then there's a problem."
-NHK主要ニュースから、昭和南海地震から80年 次の巨大地震のエネルギー蓄積の可能性。
-四国や関西を中心に1400人余りが犠牲になった「昭和南海地震」から、21日で80年です。震源となった南海トラフでは、次の巨大地震の発生が懸念されていますが、専門家が地殻変動のデータなどを使って計算した…
-TechCrunchから、US Senate passes new chip export controls。
-The House could take up the bill on Monday.
-NHK主要ニュースから、福岡県議会 百条委員会 きょう藏内前議長の証人尋問。
-福岡県議会の海外活動で行われた公費の不正な支出や、正副議長ポストをめぐる金銭授受の問題を調べている「百条委員会」で21日、藏内勇夫前議長の証人尋問が行われます。自身に関する証言が相次ぐ中、「県議会のド…
-NHK主要ニュースから、陸自隊員死亡「私的な訓練」夜間含め断続的に暴行か 経緯捜査。
-陸上自衛隊の25歳の隊員が死亡した事件で、「私的な訓練」と称した集まりが行われていた4日間、死亡した隊員に対し夜間を含め断続的に暴行が行われた疑いがあることが捜査関係者への取材で分かりました。警察は隊…
-TechCrunchから、The underrated pleasures of an internet radio。
-For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide
-BBC Worldから、Tens of thousands of Hezbollah supporters stage mass protest in central Beirut。
-The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-TechCrunchから、Timothée Chalamet closes SNL with a plea for AI guardrails。
-Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
-TechCrunchから、TechCrunch Mobility: From a beer run to a driverless truck business。
-Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+NHK主要ニュースから、「マイナポータル」一部サービスを停止 不正アクセス検知で。
+古川デジタル大臣は、オンライン上で各種の行政手続きができる「マイナポータル」のシステムに不正なアクセスが検知されたことから、予防的な対応として一部のサービスを停止していることを明らかにしました。 オン…
+NHK主要ニュースから、小泉防衛相 “集団的な暴行想起させる内容はなく想像至らず”。
+小泉防衛大臣は、陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、報告を受けたメールには集団的な暴行を想起させる内容は含まれておらず報道されているような事案だとは想像が…
+NHK主要ニュースから、千葉や神奈川などでスリップ事故相次ぐ 路面凍結が原因か。
+今シーズン一番の冷え込みとなっている関東では22日朝、路面の凍結によるとみられるスリップ事故が相次いで発生しています。
+NHK主要ニュースから、福岡県議会 2議員が辞職へ 海外活動でゴルフ 不正公費支出など。
+福岡県議会の海外活動での問題を受けて辞職勧告決議案が出されていた松尾統章議員が22日午前、記者団に対し、議員辞職する意向を明らかにしました。 海外活動中に複数回ゴルフを行っていた秋田章二議員も辞職する…
+BBC Worldから、US Congress passes AI chip export restrictions in wake of Nvidia scandal。
+Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+MusicRadarから、Universal Audio is giving away a $99 pitch correction plugin completely free until New Year’s Eve - no strings attached。
+Ring in the New Year with better vocals. Download this studio-grade tuner before December 31st and it’s yours forever
+NHK主要ニュースから、国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか。
+国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。今後総会で正式に任命される予定です。
+BBC Worldから、Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace。
+Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
+TechCrunchから、Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it。
+In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
+TechCrunchから、This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory。
+Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.
+TechCrunchから、Less diligence, smaller stakes — how VC has changed in the last decade。
+VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.
+TechCrunchから、OpenAI is loosening restrictions on its models for cybersecurity pros。
+Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
