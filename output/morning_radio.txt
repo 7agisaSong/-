@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-22
-生成時刻: 11:53:26
+生成日: 2026-12-23
+生成時刻: 10:47:43
 
 おはようございます。
-今日は2026年12月22日、火曜日です。
+今日は2026年12月23日、水曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、「マイナポータル」一部サービスを停止 不正アクセス検知で。
-古川デジタル大臣は、オンライン上で各種の行政手続きができる「マイナポータル」のシステムに不正なアクセスが検知されたことから、予防的な対応として一部のサービスを停止していることを明らかにしました。 オン…
-NHK主要ニュースから、小泉防衛相 “集団的な暴行想起させる内容はなく想像至らず”。
-小泉防衛大臣は、陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、報告を受けたメールには集団的な暴行を想起させる内容は含まれておらず報道されているような事案だとは想像が…
-NHK主要ニュースから、千葉や神奈川などでスリップ事故相次ぐ 路面凍結が原因か。
-今シーズン一番の冷え込みとなっている関東では22日朝、路面の凍結によるとみられるスリップ事故が相次いで発生しています。
-NHK主要ニュースから、福岡県議会 2議員が辞職へ 海外活動でゴルフ 不正公費支出など。
-福岡県議会の海外活動での問題を受けて辞職勧告決議案が出されていた松尾統章議員が22日午前、記者団に対し、議員辞職する意向を明らかにしました。 海外活動中に複数回ゴルフを行っていた秋田章二議員も辞職する…
-BBC Worldから、US Congress passes AI chip export restrictions in wake of Nvidia scandal。
-Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
-MusicRadarから、Universal Audio is giving away a $99 pitch correction plugin completely free until New Year’s Eve - no strings attached。
-Ring in the New Year with better vocals. Download this studio-grade tuner before December 31st and it’s yours forever
-NHK主要ニュースから、国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか。
-国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。今後総会で正式に任命される予定です。
-BBC Worldから、Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace。
-Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
-TechCrunchから、Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it。
-In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
-TechCrunchから、This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory。
-Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.
-TechCrunchから、Less diligence, smaller stakes — how VC has changed in the last decade。
-VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.
-TechCrunchから、OpenAI is loosening restrictions on its models for cybersecurity pros。
-Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
+NHK主要ニュースから、【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人けがの情報。
+23日朝、京成電鉄の押上線で、普通列車が脱線し、押上線は全線で運転を見合わせています。 京成電鉄によりますと、これまでに5人がけがをし、このうち1人が重傷だという情報があるということです。列車の乗…
+NHK主要ニュースから、スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功。
+アメリカの宇宙開発企業スペースXは、打ち上げに使ったロケットと宇宙飛行を終えた宇宙船を、ともに発射台で回収することに初めて成功しました。月や火星への飛行を見据え、宇宙船を繰り返し使用する技術の開発が大…
+BBC Worldから、Trump confirms deal to sell historic property near White House to his library foundation。
+Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+NHK主要ニュースから、ナスダック株価指数下落 半導体規制やエヌビディア格下げで。
+22日のニューヨーク株式市場では半導体関連の銘柄を中心に売り注文が出て、ハイテク株の比率が高いナスダックの株価指数は一時、450ポイント余り、率にしておよそ1.8％の下落となりました。
+BBC Worldから、Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire。
+The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+NHK主要ニュースから、国会きょう会期末 定数削減法案採決なら可決・成立の公算大。
+衆議院議員の定数削減法案をめぐり、与党側は、臨時国会の会期末の23日採決したいとしていて、国民民主党も賛成することから、採決されれば可決・成立する公算が大きくなっています。 これに対し、ほかの野党は…
+TechCrunchから、Friend’s AI pendant now does errands — for a whopping $999 a month。
+The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
+TechCrunchから、AI agents are asking questions about their consciousness。
+AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.
+NHK主要ニュースから、マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決。
+6年前に自宅療養中に亡くなったサッカー界のスーパースター、ディエゴ・マラドーナ氏の治療に当たっていた医師らに対し、アルゼンチンの裁判所は、マラドーナ氏が死亡する危険性を認識しながら放置したとして、未必…
+TechCrunchから、SpaceX recovered Starship and its booster together for the first time。
+SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.
+BBC Worldから、SpaceX makes historic double catch of Starship rocket。
+The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+BBC Worldから、What we know about Ukraine's new ballistic missile。
+President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
