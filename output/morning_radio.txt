@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-23
-生成時刻: 10:47:43
+生成日: 2026-12-24
+生成時刻: 10:57:52
 
 おはようございます。
-今日は2026年12月23日、水曜日です。
+今日は2026年12月24日、木曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人けがの情報。
-23日朝、京成電鉄の押上線で、普通列車が脱線し、押上線は全線で運転を見合わせています。 京成電鉄によりますと、これまでに5人がけがをし、このうち1人が重傷だという情報があるということです。列車の乗…
-NHK主要ニュースから、スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功。
-アメリカの宇宙開発企業スペースXは、打ち上げに使ったロケットと宇宙飛行を終えた宇宙船を、ともに発射台で回収することに初めて成功しました。月や火星への飛行を見据え、宇宙船を繰り返し使用する技術の開発が大…
-BBC Worldから、Trump confirms deal to sell historic property near White House to his library foundation。
-Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
-NHK主要ニュースから、ナスダック株価指数下落 半導体規制やエヌビディア格下げで。
-22日のニューヨーク株式市場では半導体関連の銘柄を中心に売り注文が出て、ハイテク株の比率が高いナスダックの株価指数は一時、450ポイント余り、率にしておよそ1.8％の下落となりました。
-BBC Worldから、Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire。
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
-NHK主要ニュースから、国会きょう会期末 定数削減法案採決なら可決・成立の公算大。
-衆議院議員の定数削減法案をめぐり、与党側は、臨時国会の会期末の23日採決したいとしていて、国民民主党も賛成することから、採決されれば可決・成立する公算が大きくなっています。 これに対し、ほかの野党は…
-TechCrunchから、Friend’s AI pendant now does errands — for a whopping $999 a month。
-The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
-TechCrunchから、AI agents are asking questions about their consciousness。
-AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.
-NHK主要ニュースから、マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決。
-6年前に自宅療養中に亡くなったサッカー界のスーパースター、ディエゴ・マラドーナ氏の治療に当たっていた医師らに対し、アルゼンチンの裁判所は、マラドーナ氏が死亡する危険性を認識しながら放置したとして、未必…
-TechCrunchから、SpaceX recovered Starship and its booster together for the first time。
-SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.
-BBC Worldから、SpaceX makes historic double catch of Starship rocket。
-The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
-BBC Worldから、What we know about Ukraine's new ballistic missile。
-President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+BBC Worldから、Severe weather sweeps across US on busiest travel day before Christmas。
+Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+NHK主要ニュースから、運転免許証の不適正流用は33道府県警に拡大 調査結果を公表。
+運転免許更新の業務で警察が回収した古い免許証などの個人情報が捜査などに無断で流用されていた問題で、警察庁は24日に調査の中間報告書を公表し、あわせて33の道府県の警察で不適正な個人情報の取り扱いを確認…
+NHK主要ニュースから、フィギュア五輪金のザギトワが現役引退表明 秋田犬贈呈で話題。
+2018年のピョンチャンオリンピックのフィギュアスケートで金メダルを獲得し、日本から秋田犬を贈られるなど大きな話題になったロシアのアリーナ・ザギトワ選手が現役を引退することを表明しました。
+NHK主要ニュースから、全国の競輪が中止 不正アクセスで個人情報漏えいか。
+競輪を統括するJKAは基幹システムへの不正アクセスが確認され個人情報が漏えいした可能性があるとして24日、全国で開催予定だった競輪をすべて中止すると発表しました。
+BBC Worldから、US and China agree to extend trade truce by six months。
+The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+BBC Worldから、Musk's SpaceX says it restricted Starlink in Ukraine over drone use。
+In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+TechCrunchから、Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’。
+"Models are now smarter than people in some important ways," Altman wrote in a post on X.
+NHK主要ニュースから、北海道・三陸沖後発地震注意情報 すぐに避難できる備えを。
+今月18日に北海道東方沖で発生した大地震を受けて、千島海溝・日本海溝沿いでは、巨大地震が発生する可能性がふだんより高まっているとして、「北海道・三陸沖後発地震注意情報」が発表されています。もし地震が起…
+BBC Worldから、'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties。
+Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
+TechCrunchから、Tesla delivers its first Cybercab to a private customer。
+The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
+TechCrunchから、Inside Anthropic, AI agents run the show and humans try to catch up。
+Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+BBC Worldから、Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches。
+Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
