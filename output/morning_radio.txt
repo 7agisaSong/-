@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-24
-生成時刻: 10:57:52
+生成日: 2026-12-25
+生成時刻: 10:53:56
 
 おはようございます。
-今日は2026年12月24日、木曜日です。
+今日は2026年12月25日、金曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-BBC Worldから、Severe weather sweeps across US on busiest travel day before Christmas。
-Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
-NHK主要ニュースから、運転免許証の不適正流用は33道府県警に拡大 調査結果を公表。
-運転免許更新の業務で警察が回収した古い免許証などの個人情報が捜査などに無断で流用されていた問題で、警察庁は24日に調査の中間報告書を公表し、あわせて33の道府県の警察で不適正な個人情報の取り扱いを確認…
-NHK主要ニュースから、フィギュア五輪金のザギトワが現役引退表明 秋田犬贈呈で話題。
-2018年のピョンチャンオリンピックのフィギュアスケートで金メダルを獲得し、日本から秋田犬を贈られるなど大きな話題になったロシアのアリーナ・ザギトワ選手が現役を引退することを表明しました。
-NHK主要ニュースから、全国の競輪が中止 不正アクセスで個人情報漏えいか。
-競輪を統括するJKAは基幹システムへの不正アクセスが確認され個人情報が漏えいした可能性があるとして24日、全国で開催予定だった競輪をすべて中止すると発表しました。
-BBC Worldから、US and China agree to extend trade truce by six months。
-The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-BBC Worldから、Musk's SpaceX says it restricted Starlink in Ukraine over drone use。
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-TechCrunchから、Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’。
-"Models are now smarter than people in some important ways," Altman wrote in a post on X.
-NHK主要ニュースから、北海道・三陸沖後発地震注意情報 すぐに避難できる備えを。
-今月18日に北海道東方沖で発生した大地震を受けて、千島海溝・日本海溝沿いでは、巨大地震が発生する可能性がふだんより高まっているとして、「北海道・三陸沖後発地震注意情報」が発表されています。もし地震が起…
-BBC Worldから、'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties。
-Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
-TechCrunchから、Tesla delivers its first Cybercab to a private customer。
-The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
-TechCrunchから、Inside Anthropic, AI agents run the show and humans try to catch up。
-Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
-BBC Worldから、Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches。
-Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+BBC Worldから、Christmas Eve storm bring flight chaos and flood warnings to US。
+Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+NHK主要ニュースから、ロシアが日本企業幹部16人を入国禁止に 日本の制裁に対抗。
+ロシアは、ウクライナ支援などに取り組む日本企業の幹部16人に対し、ロシアへの入国を無期限で禁止しました。ウクライナ情勢をめぐり日本政府がロシアに科した制裁への対抗措置だとしています。
+NHK主要ニュースから、税制改正大綱を閣議決定 税収格差是正やEV税制など。
+政府は、25日の閣議で来年度の税制改正大綱を決定しました。 東京とそれ以外の地域との税収格差の是正に向けて、法人事業税のうち地方に再配分する割合を引き上げることなどが盛り込まれています。
+NHK主要ニュースから、来年度予算案を閣議決定 総額151兆6587億円 過去最大。
+政府は、25日の閣議で来年度（2027年度）の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円あまりと見込み、新たな国債発行額は39兆5120億…
+NHK主要ニュースから、アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に。
+アメリカのAI開発企業アンソロピックでは、社内のAIどうしが人間を介さずに連携して作業を進めるチームが多いときで数十万にのぼり、人間の監視が難しい状況になっていることがわかりました。
+TechCrunchから、In defense of OpenAI’s anti-capitalist poet AI agents。
+These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
+NHK主要ニュースから、オランダの裁判所 メタに「スマートグラス」販売禁止の判断。
+オランダの裁判所は、アメリカのIT大手「メタ」に対し、オランダ国内でメガネ型の電子端末「スマートグラス」の販売を禁止する判断を示しました。「スマートグラス」は他人のプライバシーを保護する措置が十分に取…
+BBC Worldから、'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins。
+Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
+BBC Worldから、Demand for cash jumps in Canada after cyber-attack warning。
+Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
+BBC Worldから、Zelensky and Putin say truce largely holding as Ukraine and allies call for extension。
+The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
+MusicRadarから、14 alternative Christmas songs that you may not have heard。
+Sick of those overfamiliar festive favourites? Give your ears a break with our pick of festive tunes that ring in the changes
+TechCrunchから、Maven Pet tracks your dog’s vitals so you can chew them over with AI。
+Maven Pet turns your pet's collar into a Fitbit with a chatbot.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
