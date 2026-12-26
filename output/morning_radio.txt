@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-25
-生成時刻: 10:53:56
+生成日: 2026-12-26
+生成時刻: 10:49:24
 
 おはようございます。
-今日は2026年12月25日、金曜日です。
+今日は2026年12月26日、土曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-BBC Worldから、Christmas Eve storm bring flight chaos and flood warnings to US。
-Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
-NHK主要ニュースから、ロシアが日本企業幹部16人を入国禁止に 日本の制裁に対抗。
-ロシアは、ウクライナ支援などに取り組む日本企業の幹部16人に対し、ロシアへの入国を無期限で禁止しました。ウクライナ情勢をめぐり日本政府がロシアに科した制裁への対抗措置だとしています。
-NHK主要ニュースから、税制改正大綱を閣議決定 税収格差是正やEV税制など。
-政府は、25日の閣議で来年度の税制改正大綱を決定しました。 東京とそれ以外の地域との税収格差の是正に向けて、法人事業税のうち地方に再配分する割合を引き上げることなどが盛り込まれています。
-NHK主要ニュースから、来年度予算案を閣議決定 総額151兆6587億円 過去最大。
-政府は、25日の閣議で来年度（2027年度）の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円あまりと見込み、新たな国債発行額は39兆5120億…
-NHK主要ニュースから、アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に。
-アメリカのAI開発企業アンソロピックでは、社内のAIどうしが人間を介さずに連携して作業を進めるチームが多いときで数十万にのぼり、人間の監視が難しい状況になっていることがわかりました。
-TechCrunchから、In defense of OpenAI’s anti-capitalist poet AI agents。
-These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
-NHK主要ニュースから、オランダの裁判所 メタに「スマートグラス」販売禁止の判断。
-オランダの裁判所は、アメリカのIT大手「メタ」に対し、オランダ国内でメガネ型の電子端末「スマートグラス」の販売を禁止する判断を示しました。「スマートグラス」は他人のプライバシーを保護する措置が十分に取…
-BBC Worldから、'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins。
-Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
-BBC Worldから、Demand for cash jumps in Canada after cyber-attack warning。
-Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
-BBC Worldから、Zelensky and Putin say truce largely holding as Ukraine and allies call for extension。
-The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
-MusicRadarから、14 alternative Christmas songs that you may not have heard。
-Sick of those overfamiliar festive favourites? Give your ears a break with our pick of festive tunes that ring in the changes
-TechCrunchから、Maven Pet tracks your dog’s vitals so you can chew them over with AI。
-Maven Pet turns your pet's collar into a Fitbit with a chatbot.
+BBC Worldから、Russia launches missile attack on Kyiv after Christmas ceasefire expires。
+Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
+NHK主要ニュースから、あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を。
+強い冬型の気圧配置と寒気の影響で、これから27日にかけて北日本から西日本の日本海側を中心に、広い範囲で大雪になる見込みです。日本海側では積雪が急増するおそれがあるほかふだんあまり雪が積もらない太平洋側…
+NHK主要ニュースから、京成電鉄押上線 一部区間で運転再開 脱線場所の復旧続く。
+京成電鉄押上線は、脱線事故の影響で全線で運転を取りやめていましたが、26日午前7時に青砥駅と八広駅の間で運転を再開しました。 午前9時半現在、▽残る八広駅と押上駅の間は、復旧作業が続いているため運転…
+TechCrunchから、A look back at the European unicorns of 2026。
+57 new unicorns were born out of Europe in 2026 — more than one a week.
+TechCrunchから、2026 was the year AI pace-quitting became a thing。
+Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.
+NHK主要ニュースから、フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”。
+北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…
+BBC Worldから、US storms leave thousands without power and travel disrupted on Christmas Day。
+The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
+NHK主要ニュースから、きょうから年末年始の帰省ラッシュ 混雑の見通しは。
+年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。
+NHK主要ニュースから、防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針。
+陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、防衛省が特別防衛監察の最初の報告を公表し、小泉防衛大臣は組織の報告体制の見直しなどを指示しました。防衛省は、特別防衛監…
+BBC Worldから、South African influencer Sbahle Mpisane, 33, found dead in Johannesburg。
+Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
+MusicRadarから、The 18 best Christmas number 1s of all time。
+Your votes have been cast and counted - now find out who's sitting on top of the tree...
+BBC Worldから、Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing。
+The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
