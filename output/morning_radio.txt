@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-26
-生成時刻: 10:49:24
+生成日: 2026-12-27
+生成時刻: 10:02:55
 
 おはようございます。
-今日は2026年12月26日、土曜日です。
+今日は2026年12月27日、日曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-BBC Worldから、Russia launches missile attack on Kyiv after Christmas ceasefire expires。
-Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
-NHK主要ニュースから、あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を。
-強い冬型の気圧配置と寒気の影響で、これから27日にかけて北日本から西日本の日本海側を中心に、広い範囲で大雪になる見込みです。日本海側では積雪が急増するおそれがあるほかふだんあまり雪が積もらない太平洋側…
-NHK主要ニュースから、京成電鉄押上線 一部区間で運転再開 脱線場所の復旧続く。
-京成電鉄押上線は、脱線事故の影響で全線で運転を取りやめていましたが、26日午前7時に青砥駅と八広駅の間で運転を再開しました。 午前9時半現在、▽残る八広駅と押上駅の間は、復旧作業が続いているため運転…
-TechCrunchから、A look back at the European unicorns of 2026。
-57 new unicorns were born out of Europe in 2026 — more than one a week.
-TechCrunchから、2026 was the year AI pace-quitting became a thing。
-Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.
-NHK主要ニュースから、フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”。
-北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…
-BBC Worldから、US storms leave thousands without power and travel disrupted on Christmas Day。
-The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
-NHK主要ニュースから、きょうから年末年始の帰省ラッシュ 混雑の見通しは。
-年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。
-NHK主要ニュースから、防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針。
-陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、防衛省が特別防衛監察の最初の報告を公表し、小泉防衛大臣は組織の報告体制の見直しなどを指示しました。防衛省は、特別防衛監…
-BBC Worldから、South African influencer Sbahle Mpisane, 33, found dead in Johannesburg。
-Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
-MusicRadarから、The 18 best Christmas number 1s of all time。
-Your votes have been cast and counted - now find out who's sitting on top of the tree...
-BBC Worldから、Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing。
-The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
+NHK主要ニュースから、北海道 住宅兼新聞販売店など5棟焼ける火事 5人と連絡取れず。
+27日未明、北海道岩内町で住宅兼新聞販売店など5棟が焼ける火事があり、消防によりますと5人と連絡が取れなくなっているということです。
+BBC Worldから、Scores reported injured as Pro-Netanyahu protesters clash with Israeli police。
+Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
+BBC Worldから、Hezbollah's top military commander targeted in air strike, Israel says。
+It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+NHK主要ニュースから、オーバードーズ 当事者を長期的に支援 新たな取り組み始まる。
+若者の薬の過剰摂取＝オーバードーズが深刻な問題となる中、当事者を長期的に支援する民間の新たなプログラムが始まりました。
+NHK主要ニュースから、【交通影響】北海道や関西の鉄道 運休や遅れ続く。
+大雪のため、JR北海道の列車の運行は27日も影響が続く見通しです。また、関西も鉄道や空の便など、交通への影響が続いています。
+TechCrunchから、North Korean crypto hacks are reportedly powered by AI and social engineering。
+vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
+NHK主要ニュースから、【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒。
+上空の強い寒気の影響で27日朝は、東日本から西日本の日本海側を中心に雪が強まっています。27日夜にかけては日本海側では発達した雪雲が流れ込んで大雪となるおそれがあり、気象庁は車の立往生など交通への影響…
+TechCrunchから、It’s a tough time for influencers。
+There’s been a sharp downturn in the financial prospects for most influencers.
+NHK主要ニュースから、新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず。
+26日、新潟県湯沢町の道路脇の側溝で、3歳の男の子が意識不明の状態で倒れているのが見つかり、死亡が確認されました。男の子は、幼稚園のスキーキャンプのため、神奈川県から訪れていて、現場近くで雪遊びをした…
+BBC Worldから、Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC。
+The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+TechCrunchから、Study finds AI chatbots abandon safe medical advice when users push back。
+While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
+BBC Worldから、Finland accuses Russia of new airspace violation, days after shooting down suspected missile。
+Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
