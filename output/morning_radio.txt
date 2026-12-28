@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-27
-生成時刻: 10:02:55
+生成日: 2026-12-28
+生成時刻: 10:43:38
 
 おはようございます。
-今日は2026年12月27日、日曜日です。
+今日は2026年12月28日、月曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、北海道 住宅兼新聞販売店など5棟焼ける火事 5人と連絡取れず。
-27日未明、北海道岩内町で住宅兼新聞販売店など5棟が焼ける火事があり、消防によりますと5人と連絡が取れなくなっているということです。
-BBC Worldから、Scores reported injured as Pro-Netanyahu protesters clash with Israeli police。
-Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
-BBC Worldから、Hezbollah's top military commander targeted in air strike, Israel says。
+NHK主要ニュースから、【ライブ】関文科相 高市首相に辞表提出。
+関文部科学大臣は、自身の政治資金パーティーをめぐる指摘が相次ぐ中、高市総理大臣に辞表を提出しました。
+NHK主要ニュースから、相模原殺傷事件の植松聖死刑囚ら2人 死刑執行。
+2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖 死刑囚ら2人の死刑囚に、28日午前、刑が執行されました。死刑の執行は、ことし8月以来で、高市内閣では2回目です…
+BBC Worldから、Record Himalayan snow and rain raises threat of avalanches and landslides。
+At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+TechCrunchから、Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’。
+A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
+TechCrunchから、Tired of doomscrolling? Try these apps instead。
+It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
+BBC Worldから、Serbia's student-led movement declares victory in presidential election。
+Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
+TechCrunchから、Elizabeth Holmes has a new legal team。
+Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.
+NHK主要ニュースから、熊本地震発生から5か月 住まい確保できず年を越す被災者も。
+7月の熊本地震から12月28日で5か月です。 被災者の仮設住宅への入居が徐々に進む一方、今も避難所で生活する人が500人を超えるなど安心して暮らせる住まいを確保できないまま年を越す被災者も多い見通しで…
+TechCrunchから、Google says it’s adding guardrails to prevent Gemini from weakening cryptography。
+It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+BBC Worldから、Funeral held for Hezbollah commander killed in Israeli strike。
 It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
-NHK主要ニュースから、オーバードーズ 当事者を長期的に支援 新たな取り組み始まる。
-若者の薬の過剰摂取＝オーバードーズが深刻な問題となる中、当事者を長期的に支援する民間の新たなプログラムが始まりました。
-NHK主要ニュースから、【交通影響】北海道や関西の鉄道 運休や遅れ続く。
-大雪のため、JR北海道の列車の運行は27日も影響が続く見通しです。また、関西も鉄道や空の便など、交通への影響が続いています。
-TechCrunchから、North Korean crypto hacks are reportedly powered by AI and social engineering。
-vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
-NHK主要ニュースから、【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒。
-上空の強い寒気の影響で27日朝は、東日本から西日本の日本海側を中心に雪が強まっています。27日夜にかけては日本海側では発達した雪雲が流れ込んで大雪となるおそれがあり、気象庁は車の立往生など交通への影響…
-TechCrunchから、It’s a tough time for influencers。
-There’s been a sharp downturn in the financial prospects for most influencers.
-NHK主要ニュースから、新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず。
-26日、新潟県湯沢町の道路脇の側溝で、3歳の男の子が意識不明の状態で倒れているのが見つかり、死亡が確認されました。男の子は、幼稚園のスキーキャンプのため、神奈川県から訪れていて、現場近くで雪遊びをした…
-BBC Worldから、Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC。
-The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
-TechCrunchから、Study finds AI chatbots abandon safe medical advice when users push back。
-While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
-BBC Worldから、Finland accuses Russia of new airspace violation, days after shooting down suspected missile。
-Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
+TechCrunchから、Vodafone says cyberattack affected ‘limited information about some customers’。
+Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."
+NHK主要ニュースから、スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会。
+スキーキャンプで新潟県湯沢町を訪れていた横浜市の3歳の男の子が道路脇の側溝で見つかり、死亡した事故を受けて、キャンプを実施した施設が保護者を対象に説明会を開きました。
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
