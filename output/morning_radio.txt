@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-28
-生成時刻: 10:43:38
+生成日: 2026-12-29
+生成時刻: 13:01:29
 
 おはようございます。
-今日は2026年12月28日、月曜日です。
+今日は2026年12月29日、火曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、【ライブ】関文科相 高市首相に辞表提出。
-関文部科学大臣は、自身の政治資金パーティーをめぐる指摘が相次ぐ中、高市総理大臣に辞表を提出しました。
-NHK主要ニュースから、相模原殺傷事件の植松聖死刑囚ら2人 死刑執行。
-2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖 死刑囚ら2人の死刑囚に、28日午前、刑が執行されました。死刑の執行は、ことし8月以来で、高市内閣では2回目です…
-BBC Worldから、Record Himalayan snow and rain raises threat of avalanches and landslides。
-At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
-TechCrunchから、Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’。
-A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
-TechCrunchから、Tired of doomscrolling? Try these apps instead。
-It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
-BBC Worldから、Serbia's student-led movement declares victory in presidential election。
-Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
-TechCrunchから、Elizabeth Holmes has a new legal team。
-Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.
-NHK主要ニュースから、熊本地震発生から5か月 住まい確保できず年を越す被災者も。
-7月の熊本地震から12月28日で5か月です。 被災者の仮設住宅への入居が徐々に進む一方、今も避難所で生活する人が500人を超えるなど安心して暮らせる住まいを確保できないまま年を越す被災者も多い見通しで…
-TechCrunchから、Google says it’s adding guardrails to prevent Gemini from weakening cryptography。
-It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
-BBC Worldから、Funeral held for Hezbollah commander killed in Israeli strike。
-It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
-TechCrunchから、Vodafone says cyberattack affected ‘limited information about some customers’。
-Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."
-NHK主要ニュースから、スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会。
-スキーキャンプで新潟県湯沢町を訪れていた横浜市の3歳の男の子が道路脇の側溝で見つかり、死亡した事故を受けて、キャンプを実施した施設が保護者を対象に説明会を開きました。
+NHK主要ニュースから、キューバ攻撃で“有事のドル買い”円相場 1ドル＝162円台後半。
+29日の東京外国為替市場、アメリカのトランプ政権によるキューバへの攻撃を受けていわゆる“有事のドル買い”が出やすい状況となっていて、円相場は1ドル＝162円台後半で推移しています。
+NHK主要ニュースから、【速報中】JR予讃線 列車と車の衝突事故 運転士搬送 車は大破。
+年末年始の帰省ラッシュが始まる中、29日午前、高松市のJR予讃線の踏切で、特急列車と車が衝突する事故がありました。この影響で、岡山と高松を結ぶJRが運転見合わせとなっていて、帰省客に影響が出ています。
+NHK主要ニュースから、株価 値上がり キューバ攻撃の影響は限定的との見方。
+29日の東京株式市場は、アメリカのトランプ政権によるキューバへの軍事攻撃をめぐり地政学リスクが意識されているものの、日本企業への直接的な影響は限定的だという見方からまとまった売り注文は見られず、株価は…
+NHK主要ニュースから、米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？。
+キューバを攻撃したアメリカのトランプ政権は、攻撃の根拠を説明する資料を公表し、キューバの無人機がアメリカ本土への直接の軍事的脅威になると主張しました。これについてキューバ政府はトランプ政権の主張を否定…
+NHK主要ニュースから、来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか。
+来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
+BBC Worldから、Hasina's foiled homecoming tests India's gamble on Bangladesh。
+Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+TechCrunchから、AI’s gift to workers in 2027 could be more security holes to patch。
+AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
+TechCrunchから、Can a word-guessing game keep AI under control?。
+Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
+TechCrunchから、Megaspeed now faces criminal charges in Singapore。
+Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.
+TechCrunchから、When OpenAI ships your roadmap: 5 lessons for AI founders in 2027。
+As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
+TechCrunchから、Talk softly and carry a smart ring? Six dictation gadgets for the new year。
+Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.
+Google AI Blogから、6 ways to stick to your 2027 resolutions with Search。
+Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
