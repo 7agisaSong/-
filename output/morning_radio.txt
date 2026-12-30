@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-29
-生成時刻: 13:01:29
+生成日: 2026-12-30
+生成時刻: 11:16:29
 
 おはようございます。
-今日は2026年12月29日、火曜日です。
+今日は2026年12月30日、水曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、キューバ攻撃で“有事のドル買い”円相場 1ドル＝162円台後半。
-29日の東京外国為替市場、アメリカのトランプ政権によるキューバへの攻撃を受けていわゆる“有事のドル買い”が出やすい状況となっていて、円相場は1ドル＝162円台後半で推移しています。
-NHK主要ニュースから、【速報中】JR予讃線 列車と車の衝突事故 運転士搬送 車は大破。
-年末年始の帰省ラッシュが始まる中、29日午前、高松市のJR予讃線の踏切で、特急列車と車が衝突する事故がありました。この影響で、岡山と高松を結ぶJRが運転見合わせとなっていて、帰省客に影響が出ています。
-NHK主要ニュースから、株価 値上がり キューバ攻撃の影響は限定的との見方。
-29日の東京株式市場は、アメリカのトランプ政権によるキューバへの軍事攻撃をめぐり地政学リスクが意識されているものの、日本企業への直接的な影響は限定的だという見方からまとまった売り注文は見られず、株価は…
-NHK主要ニュースから、米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？。
-キューバを攻撃したアメリカのトランプ政権は、攻撃の根拠を説明する資料を公表し、キューバの無人機がアメリカ本土への直接の軍事的脅威になると主張しました。これについてキューバ政府はトランプ政権の主張を否定…
-NHK主要ニュースから、来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか。
-来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
-BBC Worldから、Hasina's foiled homecoming tests India's gamble on Bangladesh。
-Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-TechCrunchから、AI’s gift to workers in 2027 could be more security holes to patch。
-AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
-TechCrunchから、Can a word-guessing game keep AI under control?。
-Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
-TechCrunchから、Megaspeed now faces criminal charges in Singapore。
-Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.
-TechCrunchから、When OpenAI ships your roadmap: 5 lessons for AI founders in 2027。
-As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
-TechCrunchから、Talk softly and carry a smart ring? Six dictation gadgets for the new year。
-Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.
-Google AI Blogから、6 ways to stick to your 2027 resolutions with Search。
-Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
+BBC Worldから、Google says cutting-edge AI code stolen in Christmas hack。
+The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
+MusicRadarから、5 live sound engineer tips to make your band sound huge on New Year’s Eve。
+Why turning up won’t help you cut through crowd chatter - and the simple EQ, mic and gear tweaks that actually will
+BBC Worldから、Cuba backlash puts distance between US and European allies。
+The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+BBC Worldから、US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting。
+UN Secretary General António Guterres accused the US of breaching international law with the strike.
+NHK主要ニュースから、JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ。
+JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で運転を見合わせていましたが、システムが復旧し、午前8時45分ごろから順次、運転を再開しています。 …
+BBC Worldから、Adoption rights campaigner Philomena Lee dies aged 93。
+Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.
+NHK主要ニュースから、アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ。
+アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。
+TechCrunchから、Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture。
+If you think anything is private anymore, ask Alexandr Wang how his day is going.
+TechCrunchから、We dug, we pestered, we published: our favorite scoops of 2026。
+Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
+NHK主要ニュースから、大阪 生野区の住宅で火事 家族3人と連絡取れず。
+30日未明、大阪・生野区の住宅で火事があり、隣接する住宅にも延焼しました。 警察によりますと、火元の住宅に住む高齢の夫婦とその娘の3人と連絡が取れていないということで、警察と消防が確認を進めています…
+BBC Worldから、Cubans tell of anxiety and fears over what could follow US strikes。
+The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+NHK主要ニュースから、ラウル・カストロ氏“米軍に生け捕りにされないよう指示”。
+イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
