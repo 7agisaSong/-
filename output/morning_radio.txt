@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-30
-生成時刻: 11:16:29
+生成日: 2026-12-31
+生成時刻: 10:58:51
 
 おはようございます。
-今日は2026年12月30日、水曜日です。
+今日は2026年12月31日、木曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-BBC Worldから、Google says cutting-edge AI code stolen in Christmas hack。
-The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
-MusicRadarから、5 live sound engineer tips to make your band sound huge on New Year’s Eve。
-Why turning up won’t help you cut through crowd chatter - and the simple EQ, mic and gear tweaks that actually will
-BBC Worldから、Cuba backlash puts distance between US and European allies。
-The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
-BBC Worldから、US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting。
-UN Secretary General António Guterres accused the US of breaching international law with the strike.
-NHK主要ニュースから、JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ。
-JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で運転を見合わせていましたが、システムが復旧し、午前8時45分ごろから順次、運転を再開しています。 …
-BBC Worldから、Adoption rights campaigner Philomena Lee dies aged 93。
-Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.
-NHK主要ニュースから、アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ。
-アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。
-TechCrunchから、Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture。
-If you think anything is private anymore, ask Alexandr Wang how his day is going.
-TechCrunchから、We dug, we pestered, we published: our favorite scoops of 2026。
-Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
-NHK主要ニュースから、大阪 生野区の住宅で火事 家族3人と連絡取れず。
-30日未明、大阪・生野区の住宅で火事があり、隣接する住宅にも延焼しました。 警察によりますと、火元の住宅に住む高齢の夫婦とその娘の3人と連絡が取れていないということで、警察と消防が確認を進めています…
-BBC Worldから、Cubans tell of anxiety and fears over what could follow US strikes。
-The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
-NHK主要ニュースから、ラウル・カストロ氏“米軍に生け捕りにされないよう指示”。
-イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…
+NHK主要ニュースから、出産無償化へ 2028年2月に新たな仕組み開始 妊婦に現金給付。
+出産の無償化に向けて、公的医療保険で賄う新たな仕組みが2028年2月から始まります。出産の基本単価は55万円としたうえで、すべての妊婦に2万円の現金給付を行うほか、一連の費用を本人が把握できるよう、医…
+NHK主要ニュースから、グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出。
+アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。
+NHK主要ニュースから、【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も。
+強い冬型の気圧配置などの影響で元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。 最新の気象情報や交通情報を確認し、移動の時間帯や経路の変更を検討するな…
+NHK主要ニュースから、新潟市 車3台関係する事故で4歳女児含む3人死亡。
+30日夜、新潟市秋葉区で車3台が関係する事故があり、このうち1台の軽乗用車に乗っていた4歳の女の子など3人が死亡しました。当時、現場周辺の道路は凍結していたということで、警察が詳しい状況を調べています…
+NHK主要ニュースから、元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を。
+強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。北日本では猛吹雪となるおそれもあり、気象庁は大雪や猛吹雪による交通への影…
+BBC Worldから、Second 48-hour ceasefire between Ukraine and Russia takes effect。
+The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+TechCrunchから、Is Kalshi stacked against the little guy?。
+Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
+BBC Worldから、Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack。
+The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+BBC Worldから、Snapchat owner agrees to pay up to $500m in US child safety settlement。
+The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+TechCrunchから、The worst hacks, breaches, and cyberattacks of 2026。
+From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
+TechCrunchから、Geothermal promises to start reshaping the grid in 2027。
+Geothermal power made big strides in the past year, setting it up for a big 2027.
+BBC Worldから、Boss of Gucci owner apologises after saying they 'milk' big spenders like cows。
+Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
