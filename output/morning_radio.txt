@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2026-12-31
-生成時刻: 10:58:51
+生成日: 2027-01-01
+生成時刻: 11:12:00
 
 おはようございます。
-今日は2026年12月31日、木曜日です。
+今日は2027年1月1日、金曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、出産無償化へ 2028年2月に新たな仕組み開始 妊婦に現金給付。
-出産の無償化に向けて、公的医療保険で賄う新たな仕組みが2028年2月から始まります。出産の基本単価は55万円としたうえで、すべての妊婦に2万円の現金給付を行うほか、一連の費用を本人が把握できるよう、医…
-NHK主要ニュースから、グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出。
-アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。
-NHK主要ニュースから、【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も。
-強い冬型の気圧配置などの影響で元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。 最新の気象情報や交通情報を確認し、移動の時間帯や経路の変更を検討するな…
-NHK主要ニュースから、新潟市 車3台関係する事故で4歳女児含む3人死亡。
-30日夜、新潟市秋葉区で車3台が関係する事故があり、このうち1台の軽乗用車に乗っていた4歳の女の子など3人が死亡しました。当時、現場周辺の道路は凍結していたということで、警察が詳しい状況を調べています…
-NHK主要ニュースから、元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を。
-強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。北日本では猛吹雪となるおそれもあり、気象庁は大雪や猛吹雪による交通への影…
-BBC Worldから、Second 48-hour ceasefire between Ukraine and Russia takes effect。
-The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
-TechCrunchから、Is Kalshi stacked against the little guy?。
-Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
-BBC Worldから、Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack。
-The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
-BBC Worldから、Snapchat owner agrees to pay up to $500m in US child safety settlement。
-The firm said it would introduce features such as daily screen-time limits to teens in some US states.
-TechCrunchから、The worst hacks, breaches, and cyberattacks of 2026。
-From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
-TechCrunchから、Geothermal promises to start reshaping the grid in 2027。
-Geothermal power made big strides in the past year, setting it up for a big 2027.
-BBC Worldから、Boss of Gucci owner apologises after saying they 'milk' big spenders like cows。
-Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+NHK主要ニュースから、2027年元日 新年を迎えた各地の動き。
+新年を迎えた全国各地の動きをまとめました。
+BBC Worldから、At least 60 dead after avalanche buries Kashmir village。
+The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
+NHK主要ニュースから、各地で住宅火災相次ぐ 横浜では3人死亡。
+各地で住宅火災が相次いでいます。横浜市では住宅から火が出て、消防によりますと男女3人が死亡したということです。
+BBC Worldから、Actor Kiefer Sutherland facing charges in alleged assault on Uber driver。
+Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
+TechCrunchから、The government squeezes in one more startup stake before 2027。
+The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.
+BBC Worldから、Trump raises US auto tariffs on Canada in trade war escalation。
+Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
+NHK主要ニュースから、【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を。
+強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。 気象予報士の南利幸さんの…
+BBC Worldから、Trump says US working to get stranded Americans out of Cuba。
+The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
+NHK主要ニュースから、北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は。
+強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。大雪や猛吹雪による車の立往生…
+BBC Worldから、'The toughest year for Cubans' - BBC reports from Havana。
+The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.
+NHK主要ニュースから、能登半島地震3年 死者770人に 人口減少で生活再建課題。
+能登半島地震の発生から1日で3年です。地震のあとに体調が悪化するなどして亡くなる「災害関連死」と認定された人は今も増え、地震による死者は770人にのぼっています。被災した地域では人口減少が加速し人手不…
+TechCrunchから、AI is coming up with math that even experts find strange。
+AI may be coming up with ideas of its own now, including a strange new kind of math.
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
