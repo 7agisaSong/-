@@ -1,38 +1,38 @@
 朝のラジオ原稿
-生成日: 2027-01-01
-生成時刻: 11:12:00
+生成日: 2027-01-02
+生成時刻: 11:14:48
 
 おはようございます。
-今日は2027年1月1日、金曜日です。
+今日は2027年1月2日、土曜日です。
 
 まず、今日の予定を確認します。
 本日の登録予定はありません。
 
 続いて、取得したニュースの主な見出しをお伝えします。
-NHK主要ニュースから、2027年元日 新年を迎えた各地の動き。
-新年を迎えた全国各地の動きをまとめました。
-BBC Worldから、At least 60 dead after avalanche buries Kashmir village。
-The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
-NHK主要ニュースから、各地で住宅火災相次ぐ 横浜では3人死亡。
-各地で住宅火災が相次いでいます。横浜市では住宅から火が出て、消防によりますと男女3人が死亡したということです。
-BBC Worldから、Actor Kiefer Sutherland facing charges in alleged assault on Uber driver。
-Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
-TechCrunchから、The government squeezes in one more startup stake before 2027。
-The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.
-BBC Worldから、Trump raises US auto tariffs on Canada in trade war escalation。
-Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
-NHK主要ニュースから、【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を。
-強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。 気象予報士の南利幸さんの…
-BBC Worldから、Trump says US working to get stranded Americans out of Cuba。
-The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
-NHK主要ニュースから、北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は。
-強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。大雪や猛吹雪による車の立往生…
-BBC Worldから、'The toughest year for Cubans' - BBC reports from Havana。
-The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.
-NHK主要ニュースから、能登半島地震3年 死者770人に 人口減少で生活再建課題。
-能登半島地震の発生から1日で3年です。地震のあとに体調が悪化するなどして亡くなる「災害関連死」と認定された人は今も増え、地震による死者は770人にのぼっています。被災した地域では人口減少が加速し人手不…
-TechCrunchから、AI is coming up with math that even experts find strange。
-AI may be coming up with ideas of its own now, including a strange new kind of math.
+NHK主要ニュースから、【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復。
+アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…
+NHK主要ニュースから、【デスク解説】アメリカとイスラエル イランに大規模攻撃。
+アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…
+NHK主要ニュースから、北・東日本で大雪のおそれ 北海道では猛吹雪も 交通影響警戒。
+強い冬型の気圧配置の影響で、北日本の日本海側や北陸を中心に大雪となっていて、風が強まっている北海道では見通しの全くきかない猛吹雪となるところもある見込みです。 大雪は3日にかけて続く見込みで、帰省先…
+NHK主要ニュースから、福島県に「短時間大雪」の気象防災速報 交通影響に厳重警戒。
+福島県では雪の量が急激に増え、気象庁は2日午前9時58分に「短時間大雪」の気象防災速報を発表しました。 福島県では午前9時までの6時間の降雪量が、金山町で39センチ、西会津町で37センチにのぼる大雪…
+BBC Worldから、Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say。
+There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+BBC Worldから、Cuba says drones targeted in US strikes were for 'defensive' use。
+The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
+TechCrunchから、How to regain control of your feed if you’re sticking with social media。
+Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.
+BBC Worldから、Kashmir villagers tell BBC they dug for avalanche survivors for days。
+Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
+BBC Worldから、Inside Havana shipyard targeted by US strikes。
+BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
+TechCrunchから、SPACs are back, and robot makers are lining up to use them。
+Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.
+BBC Worldから、'Every step we take is a victory': One year on from deadly Swiss ski resort fire。
+As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
+MusicRadarから、Singer-songwriter Eloise talks voice notes, vocal harmonies and learning guitar by watching YouTube。
+“I don't write any lyrics down, because I've always had this rule, which is if it's a good song and you have got your feelings right, you will remember it the next day”
 
 以上、今朝取得した情報をお伝えしました。
 それでは、今日も良い一日をお過ごしください。
